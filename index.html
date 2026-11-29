@@ -53,7 +53,9 @@ border-radius:999px;padding:3px 12px;letter-spacing:.02em}
 .pos-dot{display:inline-block;width:8px;height:8px;border-radius:50%;
 margin-left:7px;vertical-align:middle;position:relative;top:-1px}
 .pos-legend{color:var(--text3)}
-.fbar{display:flex;gap:8px;margin:0 0 22px;flex-wrap:wrap}
+.fbar{display:flex;gap:8px;margin:0 0 10px;flex-wrap:wrap}
+.fbar-market{margin-bottom:22px}
+.fbtn i{font-style:normal;font-weight:600;opacity:.6;margin-left:3px}
 .fbtn{background:var(--surface);border:1px solid var(--border);border-radius:999px;
 padding:5px 16px;font-size:12px;font-weight:700;color:var(--text2);cursor:pointer;
 transition:all .12s}
@@ -67,7 +69,7 @@ border-top:1px solid var(--border);padding-top:18px}
 <div class="wrap">
   <div class="head"><div class="dot"></div><h1>Stock Cards</h1></div>
   <div class="sub">Transparent, Simply Wall St-style analysis — snowflake score, revenue Sankey, and a three-mind council verdict per stock.</div>
-  <div class="count">101 stocks · 52 sectors · grouped by sector, ranked by score · updated 2026-11-29 (refreshed monthly) </div>
+  <div class="count">101 stocks · 52 sectors · grouped by sector, ranked by score · updated 2026-11-30 (refreshed monthly) </div>
   <div class="search-wrap"><input id="q" type="search" placeholder="Search ticker, company, sector… ค้นไทยได้ (press /)" autocomplete="off"></div>
   <div class="fbar">
     <button class="fbtn active" data-f="all">All</button>
@@ -76,10 +78,17 @@ border-top:1px solid var(--border);padding-top:18px}
     <button class="fbtn" data-f="hold">Hold / Pass</button>
     <button class="fbtn" data-f="avoid">Avoid</button>
   </div>
+  <div class="fbar fbar-market">
+    <button class="fbtn active" data-m="all">All markets</button>
+    <button class="fbtn" data-m="cn">China / HK <i>23</i></button>
+    <button class="fbtn" data-m="th">Thai <i>13</i></button>
+    <button class="fbtn" data-m="us">USA <i>62</i></button>
+    <button class="fbtn" data-m="other">Other <i>3</i></button>
+  </div>
   <div id="no-hit" class="no-hit" style="display:none">No stocks match your search.</div>
   <div class="sector-head">Semiconductor Equipment<span>2</span></div>
   <div class="grid">
-    <a class="tile" href="ASML01.html" target="_blank" rel="noopener" data-search="asml01 asml holding n.v. (thai dr: asml01) nasdaq/aex: asml · thai dr asml01 (issuer bls per settrade, empirical ratio 1197) semiconductor equipment watch · conviction medium (cut from medium-high, 24 nov) — business intact, but margin of safety shrank to ~11% below fv low after the +9.3% rebound and a lower fv floor; china 23% of q3 system sales is stockpiling; ndaa/match still open. gates: leader ✅ · clear model ✅ · mos ⚠️ thin " data-stance="watch">
+    <a class="tile" href="ASML01.html" target="_blank" rel="noopener" data-search="asml01 asml holding n.v. (thai dr: asml01) nasdaq/aex: asml · thai dr asml01 (issuer bls per settrade, empirical ratio 1197) semiconductor equipment watch · conviction medium (cut from medium-high, 24 nov) — business intact, but margin of safety shrank to ~11% below fv low after the +9.3% rebound and a lower fv floor; china 23% of q3 system sales is stockpiling; ndaa/match still open. gates: leader ✅ · clear model ✅ · mos ⚠️ thin " data-stance="watch" data-market="us">
       <div class="tile-top">
         <div class="tk">ASML01</div>
         <div class="score"><b>26</b><span>/30</span></div>
@@ -89,7 +98,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Valuation: 4/6"><span class="mb-ax">Valuation</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Future Growth: 6/6"><span class="mb-ax">Future Growth</span><span class="mb-track"><span class="mb-fill" style="width:100%;background:#00c4b4"></span></span></div><div class="mb-row" title="Past Performance: 6/6"><span class="mb-ax">Past Performance</span><span class="mb-track"><span class="mb-fill" style="width:100%;background:#00c4b4"></span></span></div><div class="mb-row" title="Financial Health: 6/6"><span class="mb-ax">Financial Health</span><span class="mb-track"><span class="mb-fill" style="width:100%;background:#00c4b4"></span></span></div><div class="mb-row" title="Dividend: 1/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:17%;background:#f58b42"></span></span></div></div>
       <div class="stance" style="color:#f5c842;border-color:#f5c842">WATCH · conviction Medium</div>
     </a>
-    <a class="tile" href="ASML.html" target="_blank" rel="noopener" data-search="asml asml holding n.v. nasdaq: asml semiconductor equipment watch (best-in-class monopoly — wait for a china/cyclical scare to buy the 3x-extended stock) เครื่องผลิตชิป เซมิคอนดักเตอร์ เนเธอร์แลนด์" data-stance="buy">
+    <a class="tile" href="ASML.html" target="_blank" rel="noopener" data-search="asml asml holding n.v. nasdaq: asml semiconductor equipment watch (best-in-class monopoly — wait for a china/cyclical scare to buy the 3x-extended stock) เครื่องผลิตชิป เซมิคอนดักเตอร์ เนเธอร์แลนด์" data-stance="buy" data-market="us">
       <div class="tile-top">
         <div class="tk">ASML</div>
         <div class="score"><b>19</b><span>/30</span></div>
@@ -102,7 +111,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Consumer Internet<span>1</span></div>
   <div class="grid">
-    <a class="tile" href="SE.html" target="_blank" rel="noopener" data-search="se sea limited nyse: se consumer internet watch · medium — unchanged since 11 nov (downgraded from buy 23 oct @ $75.69). price $62.63 (20 nov) has crossed the pre-written tranche-1 line (≤$68) but cause of the -18.5% post-q3 fall is unidentified, no new filing, fy27 consensus eps still being cut, and rules require allocator + fresh council vote + margin loan repaid first. not held. call 23 oct buy @ $75.69 now -17.3% (judged 23 apr 2027). อีคอมเมิร์ซ เกม ช้อปปี้ อาเซียน" data-stance="buy">
+    <a class="tile" href="SE.html" target="_blank" rel="noopener" data-search="se sea limited nyse: se consumer internet watch · medium — unchanged since 11 nov (downgraded from buy 23 oct @ $75.69). price $62.63 (20 nov) has crossed the pre-written tranche-1 line (≤$68) but cause of the -18.5% post-q3 fall is unidentified, no new filing, fy27 consensus eps still being cut, and rules require allocator + fresh council vote + margin loan repaid first. not held. call 23 oct buy @ $75.69 now -17.3% (judged 23 apr 2027). อีคอมเมิร์ซ เกม ช้อปปี้ อาเซียน" data-stance="buy" data-market="us">
       <div class="tile-top">
         <div class="tk">SE</div>
         <div class="score"><b>26</b><span>/30</span></div>
@@ -115,7 +124,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Semiconductors<span>12</span></div>
   <div class="grid">
-    <a class="tile" href="MU.html" target="_blank" rel="noopener" data-search="mu micron technology nasdaq: mu · set dr semiconductors watch ชิป หน่วยความจำ เอไอ" data-stance="watch">
+    <a class="tile" href="MU.html" target="_blank" rel="noopener" data-search="mu micron technology nasdaq: mu · set dr semiconductors watch ชิป หน่วยความจำ เอไอ" data-stance="watch" data-market="us">
       <div class="tile-top">
         <div class="tk">MU</div>
         <div class="score"><b>25</b><span>/30</span></div>
@@ -125,7 +134,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Valuation: 6/6"><span class="mb-ax">Valuation</span><span class="mb-track"><span class="mb-fill" style="width:100%;background:#00c4b4"></span></span></div><div class="mb-row" title="Future Growth: 6/6"><span class="mb-ax">Future Growth</span><span class="mb-track"><span class="mb-fill" style="width:100%;background:#00c4b4"></span></span></div><div class="mb-row" title="Past Performance: 4/6"><span class="mb-ax">Past Performance</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Financial Health: 6/6"><span class="mb-ax">Financial Health</span><span class="mb-track"><span class="mb-fill" style="width:100%;background:#00c4b4"></span></span></div><div class="mb-row" title="Dividend: 1/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:17%;background:#f58b42"></span></span></div></div>
       <div class="stance" style="color:#f5c842;border-color:#f5c842">WATCH</div>
     </a>
-    <a class="tile" href="SKHYNIX.html" target="_blank" rel="noopener" data-search="skhynix sk hynix inc. krx: 000660 · nasdaq adr: skhy semiconductors watch ชิป หน่วยความจำ เกาหลี เอไอ" data-stance="watch">
+    <a class="tile" href="SKHYNIX.html" target="_blank" rel="noopener" data-search="skhynix sk hynix inc. krx: 000660 · nasdaq adr: skhy semiconductors watch ชิป หน่วยความจำ เกาหลี เอไอ" data-stance="watch" data-market="other">
       <div class="tile-top">
         <div class="tk">SKHYNIX</div>
         <div class="score"><b>23</b><span>/30</span></div>
@@ -135,7 +144,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Valuation: 5/6"><span class="mb-ax">Valuation</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div><div class="mb-row" title="Future Growth: 5/6"><span class="mb-ax">Future Growth</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div><div class="mb-row" title="Past Performance: 4/6"><span class="mb-ax">Past Performance</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Financial Health: 6/6"><span class="mb-ax">Financial Health</span><span class="mb-track"><span class="mb-fill" style="width:100%;background:#00c4b4"></span></span></div><div class="mb-row" title="Dividend: 3/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:50%;background:#f5c842"></span></span></div></div>
       <div class="stance" style="color:#f5c842;border-color:#f5c842">WATCH</div>
     </a>
-    <a class="tile" href="TSM.html" target="_blank" rel="noopener" data-search="tsm taiwan semiconductor manufacturing nyse: tsm semiconductors hold (add on further pullbacks, hard-capped) ชิป เซมิคอนดักเตอร์ ไต้หวัน โรงงานชิป" data-stance="hold">
+    <a class="tile" href="TSM.html" target="_blank" rel="noopener" data-search="tsm taiwan semiconductor manufacturing nyse: tsm semiconductors hold (add on further pullbacks, hard-capped) ชิป เซมิคอนดักเตอร์ ไต้หวัน โรงงานชิป" data-stance="hold" data-market="us">
       <div class="tile-top">
         <div class="tk">TSM</div>
         <div class="score"><b>22</b><span>/30</span></div>
@@ -145,7 +154,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Valuation: 3/6"><span class="mb-ax">Valuation</span><span class="mb-track"><span class="mb-fill" style="width:50%;background:#f5c842"></span></span></div><div class="mb-row" title="Future Growth: 6/6"><span class="mb-ax">Future Growth</span><span class="mb-track"><span class="mb-fill" style="width:100%;background:#00c4b4"></span></span></div><div class="mb-row" title="Past Performance: 6/6"><span class="mb-ax">Past Performance</span><span class="mb-track"><span class="mb-fill" style="width:100%;background:#00c4b4"></span></span></div><div class="mb-row" title="Financial Health: 6/6"><span class="mb-ax">Financial Health</span><span class="mb-track"><span class="mb-fill" style="width:100%;background:#00c4b4"></span></span></div><div class="mb-row" title="Dividend: 1/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:17%;background:#f58b42"></span></span></div></div>
       <div class="stance" style="color:#8fa3bf;border-color:#8fa3bf">HOLD</div>
     </a>
-    <a class="tile" href="SAMSUNG.html" target="_blank" rel="noopener" data-search="samsung samsung electronics krx: 005930 · no thai dr found semiconductors watch ชิป มือถือ เกาหลี หน่วยความจำ" data-stance="watch">
+    <a class="tile" href="SAMSUNG.html" target="_blank" rel="noopener" data-search="samsung samsung electronics krx: 005930 · no thai dr found semiconductors watch ชิป มือถือ เกาหลี หน่วยความจำ" data-stance="watch" data-market="other">
       <div class="tile-top">
         <div class="tk">SAMSUNG</div>
         <div class="score"><b>21</b><span>/30</span></div>
@@ -155,7 +164,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Valuation: 4/6"><span class="mb-ax">Valuation</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Future Growth: 5/6"><span class="mb-ax">Future Growth</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div><div class="mb-row" title="Past Performance: 4/6"><span class="mb-ax">Past Performance</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Financial Health: 6/6"><span class="mb-ax">Financial Health</span><span class="mb-track"><span class="mb-fill" style="width:100%;background:#00c4b4"></span></span></div><div class="mb-row" title="Dividend: 2/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:33%;background:#f5c842"></span></span></div></div>
       <div class="stance" style="color:#f5c842;border-color:#f5c842">WATCH</div>
     </a>
-    <a class="tile" href="ADI.html" target="_blank" rel="noopener" data-search="adi analog devices nasdaq: adi semiconductors watch — inside fair value, no margin of safety ชิป อนาล็อก เซมิคอนดักเตอร์" data-stance="watch">
+    <a class="tile" href="ADI.html" target="_blank" rel="noopener" data-search="adi analog devices nasdaq: adi semiconductors watch — inside fair value, no margin of safety ชิป อนาล็อก เซมิคอนดักเตอร์" data-stance="watch" data-market="us">
       <div class="tile-top">
         <div class="tk">ADI</div>
         <div class="score"><b>20</b><span>/30</span></div>
@@ -165,7 +174,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Valuation: 4/6"><span class="mb-ax">Valuation</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Future Growth: 3/6"><span class="mb-ax">Future Growth</span><span class="mb-track"><span class="mb-fill" style="width:50%;background:#f5c842"></span></span></div><div class="mb-row" title="Past Performance: 4/6"><span class="mb-ax">Past Performance</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Financial Health: 5/6"><span class="mb-ax">Financial Health</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div><div class="mb-row" title="Dividend: 4/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div></div>
       <div class="stance" style="color:#f5c842;border-color:#f5c842">WATCH</div>
     </a>
-    <a class="tile" href="AMD80.html" target="_blank" rel="noopener" data-search="amd80 advanced micro devices (thai dr) set: amd80 (underlying nasdaq: amd) semiconductors watch, conviction medium (re-eval 2026-11-23, unchanged) — underlying $424.39 (20 nov close; us session 23 nov not yet open at time of check), dr ฿3.10 (23 nov set). market-wide de-rating + hunterbrook export-control allegation, thesis (q3 rev $13.4b, dc +97%, q4 guide ~$17b) intact; no bis action found; buy needs high conviction + allocator + 10-q read; buyable money ฿0 until kss loan repaid " data-stance="buy">
+    <a class="tile" href="AMD80.html" target="_blank" rel="noopener" data-search="amd80 advanced micro devices (thai dr) set: amd80 (underlying nasdaq: amd) semiconductors watch, conviction medium (re-eval 2026-11-23, unchanged) — underlying $424.39 (20 nov close; us session 23 nov not yet open at time of check), dr ฿3.10 (23 nov set). market-wide de-rating + hunterbrook export-control allegation, thesis (q3 rev $13.4b, dc +97%, q4 guide ~$17b) intact; no bis action found; buy needs high conviction + allocator + 10-q read; buyable money ฿0 until kss loan repaid " data-stance="buy" data-market="us">
       <div class="tile-top">
         <div class="tk">AMD80</div>
         <div class="score"><b>20</b><span>/30</span></div>
@@ -175,7 +184,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Valuation: 5/6"><span class="mb-ax">Valuation</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div><div class="mb-row" title="Future Growth: 6/6"><span class="mb-ax">Future Growth</span><span class="mb-track"><span class="mb-fill" style="width:100%;background:#00c4b4"></span></span></div><div class="mb-row" title="Past Performance: 4/6"><span class="mb-ax">Past Performance</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Financial Health: 4/6"><span class="mb-ax">Financial Health</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Dividend: 0/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:0%;background:#f58b42"></span></span></div></div>
       <div class="stance" style="color:#30d97b;border-color:#30d97b">WATCH, conviction MEDIUM</div>
     </a>
-    <a class="tile" href="SKHY.html" target="_blank" rel="noopener" data-search="skhy sk hynix inc. (adr) nasdaq: skhy (adr · 10 ads = 1 common share, krx 000660) semiconductors watch (medium) — good company, expensive wrapper; not a buy at $103.57 " data-stance="buy">
+    <a class="tile" href="SKHY.html" target="_blank" rel="noopener" data-search="skhy sk hynix inc. (adr) nasdaq: skhy (adr · 10 ads = 1 common share, krx 000660) semiconductors watch (medium) — good company, expensive wrapper; not a buy at $103.57 " data-stance="buy" data-market="us">
       <div class="tile-top">
         <div class="tk">SKHY</div>
         <div class="score"><b>20</b><span>/30</span></div>
@@ -185,7 +194,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Valuation: 3/6"><span class="mb-ax">Valuation</span><span class="mb-track"><span class="mb-fill" style="width:50%;background:#f5c842"></span></span></div><div class="mb-row" title="Future Growth: 5/6"><span class="mb-ax">Future Growth</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div><div class="mb-row" title="Past Performance: 4/6"><span class="mb-ax">Past Performance</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Financial Health: 6/6"><span class="mb-ax">Financial Health</span><span class="mb-track"><span class="mb-fill" style="width:100%;background:#00c4b4"></span></span></div><div class="mb-row" title="Dividend: 2/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:33%;background:#f5c842"></span></span></div></div>
       <div class="stance" style="color:#30d97b;border-color:#30d97b">WATCH</div>
     </a>
-    <a class="tile" href="688041.html" target="_blank" rel="noopener" data-search="688041 hygon information technology (海光信息) sse: 688041 semiconductors watch — great business, wrong price (don&#x27;t chase the parabola at ¥344) ชิป ซีพียู จีน เอไอ" data-stance="watch">
+    <a class="tile" href="688041.html" target="_blank" rel="noopener" data-search="688041 hygon information technology (海光信息) sse: 688041 semiconductors watch — great business, wrong price (don&#x27;t chase the parabola at ¥344) ชิป ซีพียู จีน เอไอ" data-stance="watch" data-market="cn">
       <div class="tile-top">
         <div class="tk">688041</div>
         <div class="score"><b>18</b><span>/30</span></div>
@@ -195,7 +204,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Valuation: 1/6"><span class="mb-ax">Valuation</span><span class="mb-track"><span class="mb-fill" style="width:17%;background:#f58b42"></span></span></div><div class="mb-row" title="Future Growth: 6/6"><span class="mb-ax">Future Growth</span><span class="mb-track"><span class="mb-fill" style="width:100%;background:#00c4b4"></span></span></div><div class="mb-row" title="Past Performance: 6/6"><span class="mb-ax">Past Performance</span><span class="mb-track"><span class="mb-fill" style="width:100%;background:#00c4b4"></span></span></div><div class="mb-row" title="Financial Health: 4/6"><span class="mb-ax">Financial Health</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Dividend: 1/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:17%;background:#f58b42"></span></span></div></div>
       <div class="stance" style="color:#f5c842;border-color:#f5c842">WATCH — great business, wrong price</div>
     </a>
-    <a class="tile" href="688256.html" target="_blank" rel="noopener" data-search="688256 cambricon technologies (寒武纪) sse: 688256 semiconductors avoid at ¥1,350 — watch for a pullback (great business, dangerous price) ชิป เอไอ จีน" data-stance="avoid">
+    <a class="tile" href="688256.html" target="_blank" rel="noopener" data-search="688256 cambricon technologies (寒武纪) sse: 688256 semiconductors avoid at ¥1,350 — watch for a pullback (great business, dangerous price) ชิป เอไอ จีน" data-stance="avoid" data-market="cn">
       <div class="tile-top">
         <div class="tk">688256</div>
         <div class="score"><b>17</b><span>/30</span></div>
@@ -205,7 +214,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Valuation: 1/6"><span class="mb-ax">Valuation</span><span class="mb-track"><span class="mb-fill" style="width:17%;background:#f58b42"></span></span></div><div class="mb-row" title="Future Growth: 6/6"><span class="mb-ax">Future Growth</span><span class="mb-track"><span class="mb-fill" style="width:100%;background:#00c4b4"></span></span></div><div class="mb-row" title="Past Performance: 4/6"><span class="mb-ax">Past Performance</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Financial Health: 5/6"><span class="mb-ax">Financial Health</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div><div class="mb-row" title="Dividend: 1/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:17%;background:#f58b42"></span></span></div></div>
       <div class="stance" style="color:#e85d5d;border-color:#e85d5d">AVOID at ¥1,350 — Watch for a pullback</div>
     </a>
-    <a class="tile" href="AMD.html" target="_blank" rel="noopener" data-search="amd advanced micro devices nasdaq: amd semiconductors watch (great business, expensive entry near ath — wait for a pullback) ชิป ซีพียู จีพียู เอไอ" data-stance="watch">
+    <a class="tile" href="AMD.html" target="_blank" rel="noopener" data-search="amd advanced micro devices nasdaq: amd semiconductors watch (great business, expensive entry near ath — wait for a pullback) ชิป ซีพียู จีพียู เอไอ" data-stance="watch" data-market="us">
       <div class="tile-top">
         <div class="tk">AMD</div>
         <div class="score"><b>17</b><span>/30</span></div>
@@ -215,7 +224,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Valuation: 2/6"><span class="mb-ax">Valuation</span><span class="mb-track"><span class="mb-fill" style="width:33%;background:#f5c842"></span></span></div><div class="mb-row" title="Future Growth: 6/6"><span class="mb-ax">Future Growth</span><span class="mb-track"><span class="mb-fill" style="width:100%;background:#00c4b4"></span></span></div><div class="mb-row" title="Past Performance: 4/6"><span class="mb-ax">Past Performance</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Financial Health: 5/6"><span class="mb-ax">Financial Health</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div><div class="mb-row" title="Dividend: 0/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:0%;background:#f58b42"></span></span></div></div>
       <div class="stance" style="color:#f5c842;border-color:#f5c842">WATCH</div>
     </a>
-    <a class="tile" href="ARM.html" target="_blank" rel="noopener" data-search="arm arm holdings plc nasdaq: arm semiconductors watch — elite franchise, priced for perfection; no margin of safety ชิป สถาปัตยกรรม มือถือ" data-stance="watch">
+    <a class="tile" href="ARM.html" target="_blank" rel="noopener" data-search="arm arm holdings plc nasdaq: arm semiconductors watch — elite franchise, priced for perfection; no margin of safety ชิป สถาปัตยกรรม มือถือ" data-stance="watch" data-market="us">
       <div class="tile-top">
         <div class="tk">ARM</div>
         <div class="score"><b>17</b><span>/30</span></div>
@@ -225,7 +234,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Valuation: 1/6"><span class="mb-ax">Valuation</span><span class="mb-track"><span class="mb-fill" style="width:17%;background:#f58b42"></span></span></div><div class="mb-row" title="Future Growth: 6/6"><span class="mb-ax">Future Growth</span><span class="mb-track"><span class="mb-fill" style="width:100%;background:#00c4b4"></span></span></div><div class="mb-row" title="Past Performance: 4/6"><span class="mb-ax">Past Performance</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Financial Health: 6/6"><span class="mb-ax">Financial Health</span><span class="mb-track"><span class="mb-fill" style="width:100%;background:#00c4b4"></span></span></div><div class="mb-row" title="Dividend: 0/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:0%;background:#f58b42"></span></span></div></div>
       <div class="stance" style="color:#f5c842;border-color:#f5c842">WATCH</div>
     </a>
-    <a class="tile" href="INTC.html" target="_blank" rel="noopener" data-search="intc intel corporation nasdaq: intc semiconductors watch — real turnaround optionality, but neither cash-cow nor high-growth and valuation is stretched after the $19→$142→$98 run ชิป เซมิคอนดักเตอร์ ซีพียู" data-stance="watch">
+    <a class="tile" href="INTC.html" target="_blank" rel="noopener" data-search="intc intel corporation nasdaq: intc semiconductors watch — real turnaround optionality, but neither cash-cow nor high-growth and valuation is stretched after the $19→$142→$98 run ชิป เซมิคอนดักเตอร์ ซีพียู" data-stance="watch" data-market="us">
       <div class="tile-top">
         <div class="tk">INTC</div>
         <div class="score"><b>8</b><span>/30</span></div>
@@ -238,7 +247,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Technology<span>10</span></div>
   <div class="grid">
-    <a class="tile" href="STX.html" target="_blank" rel="noopener" data-search="stx seagate technology nasdaq: stx · set dr technology watch " data-stance="watch">
+    <a class="tile" href="STX.html" target="_blank" rel="noopener" data-search="stx seagate technology nasdaq: stx · set dr technology watch " data-stance="watch" data-market="us">
       <div class="tile-top">
         <div class="tk">STX</div>
         <div class="score"><b>25</b><span>/30</span></div>
@@ -248,7 +257,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Valuation: 5/6"><span class="mb-ax">Valuation</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div><div class="mb-row" title="Future Growth: 6/6"><span class="mb-ax">Future Growth</span><span class="mb-track"><span class="mb-fill" style="width:100%;background:#00c4b4"></span></span></div><div class="mb-row" title="Past Performance: 6/6"><span class="mb-ax">Past Performance</span><span class="mb-track"><span class="mb-fill" style="width:100%;background:#00c4b4"></span></span></div><div class="mb-row" title="Financial Health: 5/6"><span class="mb-ax">Financial Health</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div><div class="mb-row" title="Dividend: 2/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:33%;background:#f5c842"></span></span></div></div>
       <div class="stance" style="color:#f5c842;border-color:#f5c842">WATCH</div>
     </a>
-    <a class="tile" href="NVDA80.html" target="_blank" rel="noopener" data-search="nvda80 nvidia corporation nasdaq: nvda technology watch — conviction medium (คงเดิม) · 🚀 high growth · 25 พ.ย.: nvda $153.40 (−7.1% จาก $165.05) · ยังไม่มี 10-q/nt 10-q (edgar) · sec probe สื่อเท่านั้น · ผลสอบบอร์ดไม่มีผล · mos บางมาก · วันชี้ขาด 4 ธ.ค. 2026 " data-stance="watch">
+    <a class="tile" href="NVDA80.html" target="_blank" rel="noopener" data-search="nvda80 nvidia corporation nasdaq: nvda technology watch — conviction medium (คงเดิม) · 🚀 high growth · 25 พ.ย.: nvda $153.40 (−7.1% จาก $165.05) · ยังไม่มี 10-q/nt 10-q (edgar) · sec probe สื่อเท่านั้น · ผลสอบบอร์ดไม่มีผล · mos บางมาก · วันชี้ขาด 4 ธ.ค. 2026 " data-stance="watch" data-market="us">
       <div class="tile-top">
         <div class="tk">NVDA80</div>
         <div class="score"><b>24</b><span>/30</span></div>
@@ -258,7 +267,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Value: 6/6"><span class="mb-ax">Value</span><span class="mb-track"><span class="mb-fill" style="width:100%;background:#00c4b4"></span></span></div><div class="mb-row" title="Future: 6/6"><span class="mb-ax">Future</span><span class="mb-track"><span class="mb-fill" style="width:100%;background:#00c4b4"></span></span></div><div class="mb-row" title="Past: 6/6"><span class="mb-ax">Past</span><span class="mb-track"><span class="mb-fill" style="width:100%;background:#00c4b4"></span></span></div><div class="mb-row" title="Health: 3/6"><span class="mb-ax">Health</span><span class="mb-track"><span class="mb-fill" style="width:50%;background:#f5c842"></span></span></div><div class="mb-row" title="Dividend: 1/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:17%;background:#f58b42"></span></span></div></div>
       <div class="stance" style="color:#f5c842;border-color:#f5c842">WATCH — conviction Medium</div>
     </a>
-    <a class="tile" href="WDC.html" target="_blank" rel="noopener" data-search="wdc western digital corporation nasdaq: wdc · set dr technology watch " data-stance="watch">
+    <a class="tile" href="WDC.html" target="_blank" rel="noopener" data-search="wdc western digital corporation nasdaq: wdc · set dr technology watch " data-stance="watch" data-market="us">
       <div class="tile-top">
         <div class="tk">WDC</div>
         <div class="score"><b>21</b><span>/30</span></div>
@@ -268,7 +277,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Valuation: 4/6"><span class="mb-ax">Valuation</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Future Growth: 5/6"><span class="mb-ax">Future Growth</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div><div class="mb-row" title="Past Performance: 6/6"><span class="mb-ax">Past Performance</span><span class="mb-track"><span class="mb-fill" style="width:100%;background:#00c4b4"></span></span></div><div class="mb-row" title="Financial Health: 5/6"><span class="mb-ax">Financial Health</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div><div class="mb-row" title="Dividend: 1/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:17%;background:#f58b42"></span></span></div></div>
       <div class="stance" style="color:#f5c842;border-color:#f5c842">WATCH</div>
     </a>
-    <a class="tile" href="ADBE.html" target="_blank" rel="noopener" data-search="adbe adobe inc. nasdaq: adbe technology watch (conviction high, คงเดิม) · refresh 2026-11-23: adbe $217.71 (−11.5% ใน 16–20 พ.ย., igv −7.4%) ทะลุ trigger a $225 จาก market de-rating ไม่ใช่ข่าวบริษัท; thesis-gate (neither) + rpo decel + cfo interim + เงินซื้อ ฿0 ยังบล็อก buy · q4 earnings 9 ธ.ค. (ir ยืนยัน) " data-stance="buy">
+    <a class="tile" href="ADBE.html" target="_blank" rel="noopener" data-search="adbe adobe inc. nasdaq: adbe technology watch (conviction high, คงเดิม) · refresh 2026-11-23: adbe $217.71 (−11.5% ใน 16–20 พ.ย., igv −7.4%) ทะลุ trigger a $225 จาก market de-rating ไม่ใช่ข่าวบริษัท; thesis-gate (neither) + rpo decel + cfo interim + เงินซื้อ ฿0 ยังบล็อก buy · q4 earnings 9 ธ.ค. (ir ยืนยัน) " data-stance="buy" data-market="us">
       <div class="tile-top">
         <div class="tk">ADBE</div>
         <div class="score"><b>19</b><span>/30</span></div>
@@ -278,7 +287,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Valuation: 5/6"><span class="mb-ax">Valuation</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div><div class="mb-row" title="Future Growth: 3/6"><span class="mb-ax">Future Growth</span><span class="mb-track"><span class="mb-fill" style="width:50%;background:#f5c842"></span></span></div><div class="mb-row" title="Past Performance: 5/6"><span class="mb-ax">Past Performance</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div><div class="mb-row" title="Financial Health: 5/6"><span class="mb-ax">Financial Health</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div><div class="mb-row" title="Dividend: 1/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:17%;background:#f58b42"></span></span></div></div>
       <div class="stance" style="color:#30d97b;border-color:#30d97b">WATCH</div>
     </a>
-    <a class="tile" href="SNDK.html" target="_blank" rel="noopener" data-search="sndk sandisk corporation nasdaq: sndk · set dr technology watch " data-stance="watch">
+    <a class="tile" href="SNDK.html" target="_blank" rel="noopener" data-search="sndk sandisk corporation nasdaq: sndk · set dr technology watch " data-stance="watch" data-market="us">
       <div class="tile-top">
         <div class="tk">SNDK</div>
         <div class="score"><b>19</b><span>/30</span></div>
@@ -288,7 +297,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Valuation: 5/6"><span class="mb-ax">Valuation</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div><div class="mb-row" title="Future Growth: 4/6"><span class="mb-ax">Future Growth</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Past Performance: 5/6"><span class="mb-ax">Past Performance</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div><div class="mb-row" title="Financial Health: 5/6"><span class="mb-ax">Financial Health</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div><div class="mb-row" title="Dividend: 0/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:0%;background:#f58b42"></span></span></div></div>
       <div class="stance" style="color:#f5c842;border-color:#f5c842">WATCH</div>
     </a>
-    <a class="tile" href="GOOG80.html" target="_blank" rel="noopener" data-search="goog80 alphabet inc. (class c) nasdaq: goog technology watch (medium — ลดจาก medium-high) · goog $279.53 (ปิด 23 พ.ย.) = dr ฿4.74 · กลาง พ.ย. ลง −10.6% เท่า nasdaq แล้วเด้งครึ่งหนึ่ง = ตลาด ไม่ใช่ธุรกิจ · แต่เอกสารต้นทางชี้: ระดมทุน 9m ~$147b + หนี้ c$6b ใหม่ 19 พ.ย., guide q4 search/cloud margin ลบ · 3 gates: mos ⚠️ บาง (11–18%) · โมเดล ✅ · ผู้นำ ✅ · thesis_type neither · ไม่เคยถือ " data-stance="watch">
+    <a class="tile" href="GOOG80.html" target="_blank" rel="noopener" data-search="goog80 alphabet inc. (class c) nasdaq: goog technology watch (medium — ลดจาก medium-high) · goog $279.53 (ปิด 23 พ.ย.) = dr ฿4.74 · กลาง พ.ย. ลง −10.6% เท่า nasdaq แล้วเด้งครึ่งหนึ่ง = ตลาด ไม่ใช่ธุรกิจ · แต่เอกสารต้นทางชี้: ระดมทุน 9m ~$147b + หนี้ c$6b ใหม่ 19 พ.ย., guide q4 search/cloud margin ลบ · 3 gates: mos ⚠️ บาง (11–18%) · โมเดล ✅ · ผู้นำ ✅ · thesis_type neither · ไม่เคยถือ " data-stance="watch" data-market="us">
       <div class="tile-top">
         <div class="tk">GOOG80</div>
         <div class="score"><b>17</b><span>/30</span></div>
@@ -298,7 +307,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Value: 3/6"><span class="mb-ax">Value</span><span class="mb-track"><span class="mb-fill" style="width:50%;background:#f5c842"></span></span></div><div class="mb-row" title="Future: 5/6"><span class="mb-ax">Future</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div><div class="mb-row" title="Past: 5/6"><span class="mb-ax">Past</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div><div class="mb-row" title="Health: 3/6"><span class="mb-ax">Health</span><span class="mb-track"><span class="mb-fill" style="width:50%;background:#f5c842"></span></span></div><div class="mb-row" title="Dividend: 1/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:17%;background:#f58b42"></span></span></div></div>
       <div class="stance" style="color:#f5c842;border-color:#f5c842">WATCH</div>
     </a>
-    <a class="tile" href="MRVL.html" target="_blank" rel="noopener" data-search="mrvl marvell technology, inc. nasdaq: mrvl technology watch (medium) — ธุรกิจเร่งจริงแต่ราคา $156.76 สูงกว่า base fv และดีล lumentum ทำให้โมเดลไม่ชัด 18 เดือน · 3 gates ผ่าน 1/3 (mos ❌ · clear model ❌ · market leader ✅ แคบ) · ทบทวนหลังงบ 1 ธ.ค. 2026 " data-stance="watch">
+    <a class="tile" href="MRVL.html" target="_blank" rel="noopener" data-search="mrvl marvell technology, inc. nasdaq: mrvl technology watch (medium) — ธุรกิจเร่งจริงแต่ราคา $156.76 สูงกว่า base fv และดีล lumentum ทำให้โมเดลไม่ชัด 18 เดือน · 3 gates ผ่าน 1/3 (mos ❌ · clear model ❌ · market leader ✅ แคบ) · ทบทวนหลังงบ 1 ธ.ค. 2026 " data-stance="watch" data-market="us">
       <div class="tile-top">
         <div class="tk">MRVL</div>
         <div class="score"><b>15</b><span>/30</span></div>
@@ -308,7 +317,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Value: 2/6"><span class="mb-ax">Value</span><span class="mb-track"><span class="mb-fill" style="width:33%;background:#f5c842"></span></span></div><div class="mb-row" title="Future: 5/6"><span class="mb-ax">Future</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div><div class="mb-row" title="Past: 3/6"><span class="mb-ax">Past</span><span class="mb-track"><span class="mb-fill" style="width:50%;background:#f5c842"></span></span></div><div class="mb-row" title="Health: 4/6"><span class="mb-ax">Health</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Dividend: 1/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:17%;background:#f58b42"></span></span></div></div>
       <div class="stance" style="color:#f5c842;border-color:#f5c842">WATCH</div>
     </a>
-    <a class="tile" href="AAPL80.html" target="_blank" rel="noopener" data-search="aapl80 apple inc. set dr · nasdaq: aapl technology watch, high conviction — ราคาลง −3.8% ตามตลาด (market-wide de-rating) แต่ thesis/eps ไม่เปลี่ยน; ยังเหนือ base fv +8% ไม่มี mos " data-stance="watch">
+    <a class="tile" href="AAPL80.html" target="_blank" rel="noopener" data-search="aapl80 apple inc. set dr · nasdaq: aapl technology watch, high conviction — ราคาลง −3.8% ตามตลาด (market-wide de-rating) แต่ thesis/eps ไม่เปลี่ยน; ยังเหนือ base fv +8% ไม่มี mos " data-stance="watch" data-market="us">
       <div class="tile-top">
         <div class="tk">AAPL80</div>
         <div class="score"><b>14</b><span>/30</span></div>
@@ -318,7 +327,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Valuation: 1/6"><span class="mb-ax">Valuation</span><span class="mb-track"><span class="mb-fill" style="width:17%;background:#f58b42"></span></span></div><div class="mb-row" title="Future Growth: 3/6"><span class="mb-ax">Future Growth</span><span class="mb-track"><span class="mb-fill" style="width:50%;background:#f5c842"></span></span></div><div class="mb-row" title="Past Performance: 4/6"><span class="mb-ax">Past Performance</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Financial Health: 5/6"><span class="mb-ax">Financial Health</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div><div class="mb-row" title="Dividend: 1/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:17%;background:#f58b42"></span></span></div></div>
       <div class="stance" style="color:#f5c842;border-color:#f5c842">WATCH, High conviction — ราคาลง −3.8% ตามตลาด</div>
     </a>
-    <a class="tile" href="DELTA.html" target="_blank" rel="noopener" data-search="delta delta electronics (thailand) public company limited set: delta technology watch · conviction medium · no position — news-driven refresh 2026-11-06 (was watch/medium 2026-09-28) " data-stance="watch">
+    <a class="tile" href="DELTA.html" target="_blank" rel="noopener" data-search="delta delta electronics (thailand) public company limited set: delta technology watch · conviction medium · no position — news-driven refresh 2026-11-06 (was watch/medium 2026-09-28) " data-stance="watch" data-market="th">
       <div class="tile-top">
         <div class="tk">DELTA</div>
         <div class="score"><b>14</b><span>/30</span></div>
@@ -328,7 +337,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Valuation: 2/6"><span class="mb-ax">Valuation</span><span class="mb-track"><span class="mb-fill" style="width:33%;background:#f5c842"></span></span></div><div class="mb-row" title="Future Growth: 4/6"><span class="mb-ax">Future Growth</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Past Performance: 3/6"><span class="mb-ax">Past Performance</span><span class="mb-track"><span class="mb-fill" style="width:50%;background:#f5c842"></span></span></div><div class="mb-row" title="Financial Health: 5/6"><span class="mb-ax">Financial Health</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div><div class="mb-row" title="Dividend: 0/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:0%;background:#f58b42"></span></span></div></div>
       <div class="stance" style="color:#f5c842;border-color:#f5c842">WATCH · conviction Medium · no position — news-driven refresh 2026-11-06</div>
     </a>
-    <a class="tile" href="ASTS.html" target="_blank" rel="noopener" data-search="asts ast spacemobile, inc. nasdaq: asts technology watch — stock agent: watch (medium), ทบทวน 2026-11-21 ที่ $23.27 · โซนเดิม $52–58 ยกเลิก · ราคาหายไป 66% จาก card ส.ค. ส่วนใหญ่เพราะเรื่องเฉพาะบริษัท (spacex/fcc, timeline เลื่อน, blacklift + หุ้น firefly) ไม่ใช่ macro · มติ council ด้านบนเป็นของ 12 ส.ค. ที่ $69 ยังไม่ได้โหวตใหม่ " data-stance="watch">
+    <a class="tile" href="ASTS.html" target="_blank" rel="noopener" data-search="asts ast spacemobile, inc. nasdaq: asts technology watch — stock agent: watch (medium), ทบทวน 2026-11-21 ที่ $23.27 · โซนเดิม $52–58 ยกเลิก · ราคาหายไป 66% จาก card ส.ค. ส่วนใหญ่เพราะเรื่องเฉพาะบริษัท (spacex/fcc, timeline เลื่อน, blacklift + หุ้น firefly) ไม่ใช่ macro · มติ council ด้านบนเป็นของ 12 ส.ค. ที่ $69 ยังไม่ได้โหวตใหม่ " data-stance="watch" data-market="us">
       <div class="tile-top">
         <div class="tk">ASTS</div>
         <div class="score"><b>8</b><span>/30</span></div>
@@ -341,7 +350,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Technology Hardware / AI Infrastructure<span>1</span></div>
   <div class="grid">
-    <a class="tile" href="DELL19.html" target="_blank" rel="noopener" data-search="dell19 dell technologies inc (thai dr) set: dell19 (underlying nyse: dell) technology hardware / ai infrastructure watch, conviction medium (unchanged) - 11-20 drop (-11% dell, nvda -14%, smci -9%, hpe -10%) is a sector/market de-rating, not a company event: guide $192b / eps $25.50 untouched, ~10.9x fwd. but q3 prints 11-24 against a high bar, and nvda ceo/sec-probe + fed dec hike + smci margin read-across remain; decide after the print; allocator first; buyable cash is ฿0 until margin loan repaid " data-stance="buy">
+    <a class="tile" href="DELL19.html" target="_blank" rel="noopener" data-search="dell19 dell technologies inc (thai dr) set: dell19 (underlying nyse: dell) technology hardware / ai infrastructure watch, conviction medium (unchanged) - 11-20 drop (-11% dell, nvda -14%, smci -9%, hpe -10%) is a sector/market de-rating, not a company event: guide $192b / eps $25.50 untouched, ~10.9x fwd. but q3 prints 11-24 against a high bar, and nvda ceo/sec-probe + fed dec hike + smci margin read-across remain; decide after the print; allocator first; buyable cash is ฿0 until margin loan repaid " data-stance="buy" data-market="us">
       <div class="tile-top">
         <div class="tk">DELL19</div>
         <div class="score"><b>24</b><span>/30</span></div>
@@ -354,7 +363,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Telecom<span>1</span></div>
   <div class="grid">
-    <a class="tile" href="CHINAMOBILE.html" target="_blank" rel="noopener" data-search="chinamobile china mobile hkex: 0941 (dr: chmobile19) telecom hold — cash-cow income core, earnings reset 💰 (was buy/high) โทรคมนาคม มือถือ จีน ปันผล" data-stance="buy">
+    <a class="tile" href="CHINAMOBILE.html" target="_blank" rel="noopener" data-search="chinamobile china mobile hkex: 0941 (dr: chmobile19) telecom hold — cash-cow income core, earnings reset 💰 (was buy/high) โทรคมนาคม มือถือ จีน ปันผล" data-stance="buy" data-market="cn">
       <div class="tile-top">
         <div class="tk">CHINAMOBILE</div>
         <div class="score"><b>23</b><span>/30</span></div>
@@ -367,7 +376,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Financials<span>3</span></div>
   <div class="grid">
-    <a class="tile" href="FUTU.html" target="_blank" rel="noopener" data-search="futu futu holdings nasdaq: futu financials watch · med-low conviction (stance unchanged, fv cut) — q3-26 (11-19): rev +4.5%, ni flat, client assets hk$1.33t (−4.6% qoq), take-rate 7.5→5.6bps; price us$83.02 broke the 52w low and old us$85 bear. buyable cash ฿0 (kss loan). council not re-polled. โบรกเกอร์ หุ้น จีน เทรด" data-stance="buy">
+    <a class="tile" href="FUTU.html" target="_blank" rel="noopener" data-search="futu futu holdings nasdaq: futu financials watch · med-low conviction (stance unchanged, fv cut) — q3-26 (11-19): rev +4.5%, ni flat, client assets hk$1.33t (−4.6% qoq), take-rate 7.5→5.6bps; price us$83.02 broke the 52w low and old us$85 bear. buyable cash ฿0 (kss loan). council not re-polled. โบรกเกอร์ หุ้น จีน เทรด" data-stance="buy" data-market="cn">
       <div class="tile-top">
         <div class="tk">FUTU</div>
         <div class="score"><b>23</b><span>/30</span></div>
@@ -377,7 +386,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Valuation: 6/6"><span class="mb-ax">Valuation</span><span class="mb-track"><span class="mb-fill" style="width:100%;background:#00c4b4"></span></span></div><div class="mb-row" title="Future Growth: 4/6"><span class="mb-ax">Future Growth</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Past Performance: 6/6"><span class="mb-ax">Past Performance</span><span class="mb-track"><span class="mb-fill" style="width:100%;background:#00c4b4"></span></span></div><div class="mb-row" title="Financial Health: 5/6"><span class="mb-ax">Financial Health</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div><div class="mb-row" title="Dividend: 2/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:33%;background:#f5c842"></span></span></div></div>
       <div class="stance" style="color:#30d97b;border-color:#30d97b">WATCH · Med-low conviction</div>
     </a>
-    <a class="tile" href="IBKR.html" target="_blank" rel="noopener" data-search="ibkr interactive brokers nasdaq: ibkr financials watch (medium) · re-eval 2026-11-23 at $71.19 · market-wide de-rating, no company news; below fv, awaiting nov darts (~1 dec) · no buyable cash โบรกเกอร์ หุ้น เทรด" data-stance="buy">
+    <a class="tile" href="IBKR.html" target="_blank" rel="noopener" data-search="ibkr interactive brokers nasdaq: ibkr financials watch (medium) · re-eval 2026-11-23 at $71.19 · market-wide de-rating, no company news; below fv, awaiting nov darts (~1 dec) · no buyable cash โบรกเกอร์ หุ้น เทรด" data-stance="buy" data-market="us">
       <div class="tile-top">
         <div class="tk">IBKR</div>
         <div class="score"><b>22</b><span>/30</span></div>
@@ -387,7 +396,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Valuation: 5/6"><span class="mb-ax">Valuation</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div><div class="mb-row" title="Future Growth: 3/6"><span class="mb-ax">Future Growth</span><span class="mb-track"><span class="mb-fill" style="width:50%;background:#f5c842"></span></span></div><div class="mb-row" title="Past Performance: 6/6"><span class="mb-ax">Past Performance</span><span class="mb-track"><span class="mb-fill" style="width:100%;background:#00c4b4"></span></span></div><div class="mb-row" title="Financial Health: 6/6"><span class="mb-ax">Financial Health</span><span class="mb-track"><span class="mb-fill" style="width:100%;background:#00c4b4"></span></span></div><div class="mb-row" title="Dividend: 2/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:33%;background:#f5c842"></span></span></div></div>
       <div class="stance" style="color:#30d97b;border-color:#30d97b">WATCH</div>
     </a>
-    <a class="tile" href="HOOD80.html" target="_blank" rel="noopener" data-search="hood80 robinhood markets, inc. (dr) nasdaq: hood financials watch (medium) — re-eval 2026-11-23 (รอบที่ 10) · hood ปิด $62.17 (20 พ.ย., low ใหม่) เด้ง ~$69 วันนี้ · ตลาดรวม de-rating + crypto/kalshi ลด fv $85→$80 · thesis ไม่พัง · ไม่มีเงินซื้อ (฿0) · council ยังไม่ vote " data-stance="watch">
+    <a class="tile" href="HOOD80.html" target="_blank" rel="noopener" data-search="hood80 robinhood markets, inc. (dr) nasdaq: hood financials watch (medium) — re-eval 2026-11-23 (รอบที่ 10) · hood ปิด $62.17 (20 พ.ย., low ใหม่) เด้ง ~$69 วันนี้ · ตลาดรวม de-rating + crypto/kalshi ลด fv $85→$80 · thesis ไม่พัง · ไม่มีเงินซื้อ (฿0) · council ยังไม่ vote " data-stance="watch" data-market="us">
       <div class="tile-top">
         <div class="tk">HOOD80</div>
         <div class="score"><b>12</b><span>/30</span></div>
@@ -400,7 +409,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Software / Cloud<span>1</span></div>
   <div class="grid">
-    <a class="tile" href="MSFT.html" target="_blank" rel="noopener" data-search="msft microsoft nasdaq: msft software / cloud buy (quality compounder at a fair — no longer cheap — price) ซอฟต์แวร์ คลาวด์ เอไอ วินโดวส์" data-stance="buy">
+    <a class="tile" href="MSFT.html" target="_blank" rel="noopener" data-search="msft microsoft nasdaq: msft software / cloud buy (quality compounder at a fair — no longer cheap — price) ซอฟต์แวร์ คลาวด์ เอไอ วินโดวส์" data-stance="buy" data-market="us">
       <div class="tile-top">
         <div class="tk">MSFT</div>
         <div class="score"><b>23</b><span>/30</span></div>
@@ -413,7 +422,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Healthcare<span>11</span></div>
   <div class="grid">
-    <a class="tile" href="BH.html" target="_blank" rel="noopener" data-search="bh bumrungrad hospital set: bh healthcare watch · 4/4 watch (thesis flipped to 💰 cash cow 2026-09-02 on the doubled interim dividend; numbers refreshed 2026-09-28, verdicts unchanged) โรงพยาบาล ไทย บำรุงราษฎร์" data-stance="watch">
+    <a class="tile" href="BH.html" target="_blank" rel="noopener" data-search="bh bumrungrad hospital set: bh healthcare watch · 4/4 watch (thesis flipped to 💰 cash cow 2026-09-02 on the doubled interim dividend; numbers refreshed 2026-09-28, verdicts unchanged) โรงพยาบาล ไทย บำรุงราษฎร์" data-stance="watch" data-market="th">
       <div class="tile-top">
         <div class="tk">BH</div>
         <div class="score"><b>22</b><span>/30</span></div>
@@ -423,7 +432,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Valuation: 2/6"><span class="mb-ax">Valuation</span><span class="mb-track"><span class="mb-fill" style="width:33%;background:#f5c842"></span></span></div><div class="mb-row" title="Future Growth: 4/6"><span class="mb-ax">Future Growth</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Past Performance: 6/6"><span class="mb-ax">Past Performance</span><span class="mb-track"><span class="mb-fill" style="width:100%;background:#00c4b4"></span></span></div><div class="mb-row" title="Financial Health: 6/6"><span class="mb-ax">Financial Health</span><span class="mb-track"><span class="mb-fill" style="width:100%;background:#00c4b4"></span></span></div><div class="mb-row" title="Dividend: 4/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div></div>
       <div class="stance" style="color:#f5c842;border-color:#f5c842">WATCH · 4/4 Watch</div>
     </a>
-    <a class="tile" href="LLY80.html" target="_blank" rel="noopener" data-search="lly80 eli lilly and company set dr · nyse: lly healthcare watch (ไม่ไล่ราคา · ยังไม่ถือ) — medium conviction · 🚀 high growth · rout 16–20 พ.ย. = market-wide de-rating ไม่ใช่ thesis พัง (ไม่มีข่าว/8-k เฉพาะ lly, eps consensus เดิม) · nav ฿2.29 ยังเหนือไม้ 1 ~6–10% · เงินซื้อ ฿0 (o25) " data-stance="watch">
+    <a class="tile" href="LLY80.html" target="_blank" rel="noopener" data-search="lly80 eli lilly and company set dr · nyse: lly healthcare watch (ไม่ไล่ราคา · ยังไม่ถือ) — medium conviction · 🚀 high growth · rout 16–20 พ.ย. = market-wide de-rating ไม่ใช่ thesis พัง (ไม่มีข่าว/8-k เฉพาะ lly, eps consensus เดิม) · nav ฿2.29 ยังเหนือไม้ 1 ~6–10% · เงินซื้อ ฿0 (o25) " data-stance="watch" data-market="us">
       <div class="tile-top">
         <div class="tk">LLY80</div>
         <div class="score"><b>20</b><span>/30</span></div>
@@ -433,7 +442,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Valuation: 3/6"><span class="mb-ax">Valuation</span><span class="mb-track"><span class="mb-fill" style="width:50%;background:#f5c842"></span></span></div><div class="mb-row" title="Future Growth: 6/6"><span class="mb-ax">Future Growth</span><span class="mb-track"><span class="mb-fill" style="width:100%;background:#00c4b4"></span></span></div><div class="mb-row" title="Past Performance: 6/6"><span class="mb-ax">Past Performance</span><span class="mb-track"><span class="mb-fill" style="width:100%;background:#00c4b4"></span></span></div><div class="mb-row" title="Financial Health: 4/6"><span class="mb-ax">Financial Health</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Dividend: 1/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:17%;background:#f58b42"></span></span></div></div>
       <div class="stance" style="color:#f5c842;border-color:#f5c842">WATCH</div>
     </a>
-    <a class="tile" href="ZTS.html" target="_blank" rel="noopener" data-search="zts zoetis nyse: zts healthcare watch (medium conviction) — re-eval 2026-11-23 after us rout. $79.11 (-3.7% vs $82.11 on nov 5): market-wide de-rating, no new 8-k/guide change since q3. cytopoint plus usda-licensed nov 11 (+) vs elanco zenrelia jak share +7pts yoy and befrena full launch q1 2027 (-). no buy/avoid trigger touched (q3 us companion -8% = middle zone). buyable money is 0 thb until kss margin loan repaid. ยาสัตว์ สัตว์เลี้ยง" data-stance="avoid">
+    <a class="tile" href="ZTS.html" target="_blank" rel="noopener" data-search="zts zoetis nyse: zts healthcare watch (medium conviction) — re-eval 2026-11-23 after us rout. $79.11 (-3.7% vs $82.11 on nov 5): market-wide de-rating, no new 8-k/guide change since q3. cytopoint plus usda-licensed nov 11 (+) vs elanco zenrelia jak share +7pts yoy and befrena full launch q1 2027 (-). no buy/avoid trigger touched (q3 us companion -8% = middle zone). buyable money is 0 thb until kss margin loan repaid. ยาสัตว์ สัตว์เลี้ยง" data-stance="avoid" data-market="us">
       <div class="tile-top">
         <div class="tk">ZTS</div>
         <div class="score"><b>20</b><span>/30</span></div>
@@ -443,7 +452,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Valuation: 4/6"><span class="mb-ax">Valuation</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Future Growth: 2/6"><span class="mb-ax">Future Growth</span><span class="mb-track"><span class="mb-fill" style="width:33%;background:#f5c842"></span></span></div><div class="mb-row" title="Past Performance: 5/6"><span class="mb-ax">Past Performance</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div><div class="mb-row" title="Financial Health: 5/6"><span class="mb-ax">Financial Health</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div><div class="mb-row" title="Dividend: 4/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div></div>
       <div class="stance" style="color:#e85d5d;border-color:#e85d5d">WATCH</div>
     </a>
-    <a class="tile" href="BDMS.html" target="_blank" rel="noopener" data-search="bdms bangkok dusit medical set: bdms healthcare watch · medium · news refresh 2026-11-06: ไม่มีข่าวเฉพาะหุ้น 3-6 พ.ย., รองบ q3 ~12-16 พ.ย. (unchanged) โรงพยาบาล ไทย กรุงเทพ" data-stance="watch">
+    <a class="tile" href="BDMS.html" target="_blank" rel="noopener" data-search="bdms bangkok dusit medical set: bdms healthcare watch · medium · news refresh 2026-11-06: ไม่มีข่าวเฉพาะหุ้น 3-6 พ.ย., รองบ q3 ~12-16 พ.ย. (unchanged) โรงพยาบาล ไทย กรุงเทพ" data-stance="watch" data-market="th">
       <div class="tile-top">
         <div class="tk">BDMS</div>
         <div class="score"><b>19</b><span>/30</span></div>
@@ -453,7 +462,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Valuation: 3/6"><span class="mb-ax">Valuation</span><span class="mb-track"><span class="mb-fill" style="width:50%;background:#f5c842"></span></span></div><div class="mb-row" title="Future Growth: 3/6"><span class="mb-ax">Future Growth</span><span class="mb-track"><span class="mb-fill" style="width:50%;background:#f5c842"></span></span></div><div class="mb-row" title="Past Performance: 5/6"><span class="mb-ax">Past Performance</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div><div class="mb-row" title="Financial Health: 4/6"><span class="mb-ax">Financial Health</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Dividend: 4/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div></div>
       <div class="stance" style="color:#f5c842;border-color:#f5c842">WATCH · medium · news refresh 2026-11-06: ไม่มีข่าวเฉพาะหุ้น 3-6 พ.ย., รองบ Q3 ~12-16 พ.ย.</div>
     </a>
-    <a class="tile" href="NOVOB80.html" target="_blank" rel="noopener" data-search="[position details omitted on the public site]" data-stance="watch">
+    <a class="tile" href="NOVOB80.html" target="_blank" rel="noopener" data-search="[position details omitted on the public site]" data-stance="watch" data-market="us">
       <div class="tile-top">
         <div class="tk">NOVOB80</div>
         <div class="score"><b>19</b><span>/30</span></div>
@@ -463,7 +472,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Valuation: 4/6"><span class="mb-ax">Valuation</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Future Growth: 2/6"><span class="mb-ax">Future Growth</span><span class="mb-track"><span class="mb-fill" style="width:33%;background:#f5c842"></span></span></div><div class="mb-row" title="Past Performance: 4/6"><span class="mb-ax">Past Performance</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Financial Health: 5/6"><span class="mb-ax">Financial Health</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div><div class="mb-row" title="Dividend: 4/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div></div>
       <div class="stance" style="color:#f5c842;border-color:#f5c842">WATCH</div>
     </a>
-    <a class="tile" href="PR9.html" target="_blank" rel="noopener" data-search="pr9 praram 9 hospital set: pr9 healthcare watch · refresh 2026-11-06 (news-driven): price ฿18.90, mos ~4% to fv ฿19.70; no pr9-specific news 3-6 nov; macro rout doesn&#x27;t change thesis; q3 actual due 11 nov โรงพยาบาล ไทย พระราม 9" data-stance="watch">
+    <a class="tile" href="PR9.html" target="_blank" rel="noopener" data-search="pr9 praram 9 hospital set: pr9 healthcare watch · refresh 2026-11-06 (news-driven): price ฿18.90, mos ~4% to fv ฿19.70; no pr9-specific news 3-6 nov; macro rout doesn&#x27;t change thesis; q3 actual due 11 nov โรงพยาบาล ไทย พระราม 9" data-stance="watch" data-market="th">
       <div class="tile-top">
         <div class="tk">PR9</div>
         <div class="score"><b>19</b><span>/30</span></div>
@@ -473,7 +482,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Valuation: 2/6"><span class="mb-ax">Valuation</span><span class="mb-track"><span class="mb-fill" style="width:33%;background:#f5c842"></span></span></div><div class="mb-row" title="Future Growth: 4/6"><span class="mb-ax">Future Growth</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Past Performance: 4/6"><span class="mb-ax">Past Performance</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Financial Health: 6/6"><span class="mb-ax">Financial Health</span><span class="mb-track"><span class="mb-fill" style="width:100%;background:#00c4b4"></span></span></div><div class="mb-row" title="Dividend: 3/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:50%;background:#f5c842"></span></span></div></div>
       <div class="stance" style="color:#f5c842;border-color:#f5c842">WATCH · refresh 2026-11-06</div>
     </a>
-    <a class="tile" href="CHG.html" target="_blank" rel="noopener" data-search="chg chularat hospital group set: chg healthcare watch — reaffirmed 2026-11-06 (฿1.60, above ฿1.46–1.50 add zone; no 3q26 results yet, no chg-specific news nov 3-6; us rout has no read-through) โรงพยาบาล ไทย จุฬารัตน์" data-stance="watch">
+    <a class="tile" href="CHG.html" target="_blank" rel="noopener" data-search="chg chularat hospital group set: chg healthcare watch — reaffirmed 2026-11-06 (฿1.60, above ฿1.46–1.50 add zone; no 3q26 results yet, no chg-specific news nov 3-6; us rout has no read-through) โรงพยาบาล ไทย จุฬารัตน์" data-stance="watch" data-market="th">
       <div class="tile-top">
         <div class="tk">CHG</div>
         <div class="score"><b>18</b><span>/30</span></div>
@@ -483,7 +492,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Valuation: 3/6"><span class="mb-ax">Valuation</span><span class="mb-track"><span class="mb-fill" style="width:50%;background:#f5c842"></span></span></div><div class="mb-row" title="Future Growth: 2/6"><span class="mb-ax">Future Growth</span><span class="mb-track"><span class="mb-fill" style="width:33%;background:#f5c842"></span></span></div><div class="mb-row" title="Past Performance: 3/6"><span class="mb-ax">Past Performance</span><span class="mb-track"><span class="mb-fill" style="width:50%;background:#f5c842"></span></span></div><div class="mb-row" title="Financial Health: 6/6"><span class="mb-ax">Financial Health</span><span class="mb-track"><span class="mb-fill" style="width:100%;background:#00c4b4"></span></span></div><div class="mb-row" title="Dividend: 4/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div></div>
       <div class="stance" style="color:#f5c842;border-color:#f5c842">WATCH — reaffirmed 2026-11-06</div>
     </a>
-    <a class="tile" href="WUXIBIO.html" target="_blank" rel="noopener" data-search="wuxibio wuxi biologics (cayman) inc. hkex: 2269 · adr: wxxwy healthcare watch (medium conviction) · 2026-11-23 re-eval: price hk$40.96 (-16% since 6 nov) is a multiple de-rating, no new filing; bcc list (2026-12-18) still the binary; unchanged stance, better risk/reward ยา ชีวเภสัช จีน รับจ้างผลิต" data-stance="watch">
+    <a class="tile" href="WUXIBIO.html" target="_blank" rel="noopener" data-search="wuxibio wuxi biologics (cayman) inc. hkex: 2269 · adr: wxxwy healthcare watch (medium conviction) · 2026-11-23 re-eval: price hk$40.96 (-16% since 6 nov) is a multiple de-rating, no new filing; bcc list (2026-12-18) still the binary; unchanged stance, better risk/reward ยา ชีวเภสัช จีน รับจ้างผลิต" data-stance="watch" data-market="cn">
       <div class="tile-top">
         <div class="tk">WUXIBIO</div>
         <div class="score"><b>18</b><span>/30</span></div>
@@ -493,7 +502,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Valuation: 3/6"><span class="mb-ax">Valuation</span><span class="mb-track"><span class="mb-fill" style="width:50%;background:#f5c842"></span></span></div><div class="mb-row" title="Future Growth: 5/6"><span class="mb-ax">Future Growth</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div><div class="mb-row" title="Past Performance: 4/6"><span class="mb-ax">Past Performance</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Financial Health: 5/6"><span class="mb-ax">Financial Health</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div><div class="mb-row" title="Dividend: 1/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:17%;background:#f58b42"></span></span></div></div>
       <div class="stance" style="color:#f5c842;border-color:#f5c842">WATCH</div>
     </a>
-    <a class="tile" href="IDXX.html" target="_blank" rel="noopener" data-search="idxx idexx laboratories nasdaq: idxx healthcare watch (medium conviction) — re-eval 2026-11-23 (was watch/medium). us rout took idxx only −3% from 16 nov ($710→$689; $676 low 20 nov); no company news since q3 (2 nov) so this is a market de-rating, thesis intact. fwd p/e ~45.8x guide; base fv ~$650 (−5.7%), bear $480–520, r/r ~0.5:1. buyable money ฿0 (kss loan). not holding; no action. " data-stance="buy">
+    <a class="tile" href="IDXX.html" target="_blank" rel="noopener" data-search="idxx idexx laboratories nasdaq: idxx healthcare watch (medium conviction) — re-eval 2026-11-23 (was watch/medium). us rout took idxx only −3% from 16 nov ($710→$689; $676 low 20 nov); no company news since q3 (2 nov) so this is a market de-rating, thesis intact. fwd p/e ~45.8x guide; base fv ~$650 (−5.7%), bear $480–520, r/r ~0.5:1. buyable money ฿0 (kss loan). not holding; no action. " data-stance="buy" data-market="us">
       <div class="tile-top">
         <div class="tk">IDXX</div>
         <div class="score"><b>15</b><span>/30</span></div>
@@ -503,7 +512,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Valuation: 1/6"><span class="mb-ax">Valuation</span><span class="mb-track"><span class="mb-fill" style="width:17%;background:#f58b42"></span></span></div><div class="mb-row" title="Future Growth: 4/6"><span class="mb-ax">Future Growth</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Past Performance: 5/6"><span class="mb-ax">Past Performance</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div><div class="mb-row" title="Financial Health: 5/6"><span class="mb-ax">Financial Health</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div><div class="mb-row" title="Dividend: 0/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:0%;background:#f58b42"></span></span></div></div>
       <div class="stance" style="color:#30d97b;border-color:#30d97b">WATCH</div>
     </a>
-    <a class="tile" href="HALO.html" target="_blank" rel="noopener" data-search="halo halozyme therapeutics, inc. nasdaq: halo healthcare watch (medium) — ไม่ซื้อที่ราคานี้ · thesis_type neither (high growth ผ่านย้อนหลัง +39% แต่ guidance ถึง 2028 โต ~9%/ปี; ไม่จ่ายปันผล) · 3 gates: mos ❌ · clear model ✅ (มีข้อแม้) · market leader ✅ · ไม่ได้ถือ ไม่เคยถือ ไม่อยู่ใน watchlist " data-stance="watch">
+    <a class="tile" href="HALO.html" target="_blank" rel="noopener" data-search="halo halozyme therapeutics, inc. nasdaq: halo healthcare watch (medium) — ไม่ซื้อที่ราคานี้ · thesis_type neither (high growth ผ่านย้อนหลัง +39% แต่ guidance ถึง 2028 โต ~9%/ปี; ไม่จ่ายปันผล) · 3 gates: mos ❌ · clear model ✅ (มีข้อแม้) · market leader ✅ · ไม่ได้ถือ ไม่เคยถือ ไม่อยู่ใน watchlist " data-stance="watch" data-market="us">
       <div class="tile-top">
         <div class="tk">HALO</div>
         <div class="score"><b>13</b><span>/30</span></div>
@@ -513,7 +522,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Value: 2/6"><span class="mb-ax">Value</span><span class="mb-track"><span class="mb-fill" style="width:33%;background:#f5c842"></span></span></div><div class="mb-row" title="Future: 3/6"><span class="mb-ax">Future</span><span class="mb-track"><span class="mb-fill" style="width:50%;background:#f5c842"></span></span></div><div class="mb-row" title="Past: 5/6"><span class="mb-ax">Past</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div><div class="mb-row" title="Health: 3/6"><span class="mb-ax">Health</span><span class="mb-track"><span class="mb-fill" style="width:50%;background:#f5c842"></span></span></div><div class="mb-row" title="Dividend: 0/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:0%;background:#f58b42"></span></span></div></div>
       <div class="stance" style="color:#f5c842;border-color:#f5c842">WATCH</div>
     </a>
-    <a class="tile" href="HIMS.html" target="_blank" rel="noopener" data-search="hims hims &amp; hers health, inc. nyse: hims healthcare watch (medium conviction) — stock agent: watch · council 4/4 pass เอกฉันท์ (warren ถึงขั้น too hard) ราคาเต็มมูลค่าบนคดีระดับ ftc/doj ที่โจมตีตัวโมเดลธุรกิจเอง " data-stance="watch">
+    <a class="tile" href="HIMS.html" target="_blank" rel="noopener" data-search="hims hims &amp; hers health, inc. nyse: hims healthcare watch (medium conviction) — stock agent: watch · council 4/4 pass เอกฉันท์ (warren ถึงขั้น too hard) ราคาเต็มมูลค่าบนคดีระดับ ftc/doj ที่โจมตีตัวโมเดลธุรกิจเอง " data-stance="watch" data-market="us">
       <div class="tile-top">
         <div class="tk">HIMS</div>
         <div class="score"><b>11</b><span>/30</span></div>
@@ -526,7 +535,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Software — Financial / SMB &amp; Consumer<span>1</span></div>
   <div class="grid">
-    <a class="tile" href="INTU.html" target="_blank" rel="noopener" data-search="[position details omitted on the public site]" data-stance="watch">
+    <a class="tile" href="INTU.html" target="_blank" rel="noopener" data-search="[position details omitted on the public site]" data-stance="watch" data-market="us">
       <div class="tile-top">
         <div class="tk">INTU</div>
         <div class="score"><b>22</b><span>/30</span></div>
@@ -539,7 +548,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">China Internet<span>7</span></div>
   <div class="grid">
-    <a class="tile" href="TCOM.html" target="_blank" rel="noopener" data-search="tcom trip.com group hkex: 9961 · nasdaq: tcom (dr: tripcom80) china internet watch · medium (unchanged) — sold 2026-07-30 @ ฿1.56, not held; buyable money ฿0. 23 พ.ย.: ราคาคืนกำไร (฿1.38, hk$318) หลัง us rout; ไม่ซื้อก่อนงบ q3 1 ธ.ค.; stance/fv refresh ไม่ใช่คำสั่งซื้อ ท่องเที่ยว จองโรงแรม ตั๋วเครื่องบิน จีน" data-stance="buy">
+    <a class="tile" href="TCOM.html" target="_blank" rel="noopener" data-search="tcom trip.com group hkex: 9961 · nasdaq: tcom (dr: tripcom80) china internet watch · medium (unchanged) — sold 2026-07-30 @ ฿1.56, not held; buyable money ฿0. 23 พ.ย.: ราคาคืนกำไร (฿1.38, hk$318) หลัง us rout; ไม่ซื้อก่อนงบ q3 1 ธ.ค.; stance/fv refresh ไม่ใช่คำสั่งซื้อ ท่องเที่ยว จองโรงแรม ตั๋วเครื่องบิน จีน" data-stance="buy" data-market="cn">
       <div class="tile-top">
         <div class="tk">TCOM</div>
         <div class="score"><b>22</b><span>/30</span></div>
@@ -549,7 +558,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Valuation: 6/6"><span class="mb-ax">Valuation</span><span class="mb-track"><span class="mb-fill" style="width:100%;background:#00c4b4"></span></span></div><div class="mb-row" title="Future Growth: 4/6"><span class="mb-ax">Future Growth</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Past Performance: 4/6"><span class="mb-ax">Past Performance</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Financial Health: 6/6"><span class="mb-ax">Financial Health</span><span class="mb-track"><span class="mb-fill" style="width:100%;background:#00c4b4"></span></span></div><div class="mb-row" title="Dividend: 1/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:17%;background:#f58b42"></span></span></div></div>
       <div class="stance" style="color:#30d97b;border-color:#30d97b">WATCH · Medium</div>
     </a>
-    <a class="tile" href="TENCENT80.html" target="_blank" rel="noopener" data-search="tencent80 tencent holdings ltd. set dr · hkex: 0700 china internet watch · medium (unchanged 2026-11-24; o17 add-gate 1 of 3 — fcf fail, buyback hk$0 so far, ads pass) — watch · medium (unchanged 2026-11-23) — watch · medium (down from hold) — 2026-11-19 after q3-2026 results (hkex 18 nov 16:30): the pre-registered fail line (1) was crossed — operating cash flow rmb2.6b (second quarter below rmb65b) and ex-prepayment fcf +rmb16.9b (&lt;+rmb30b). reported fcf -rmb69.1b, net debt rmb13.7b (net cash rmb58.2b in june), capex rmb81.4b. business lines fine: ads +19%, domestic games +11%, cloud +35%, ex-ai non-ifrs op +8%; reported non-ifrs op -6%. proposal to allocator: trim 10,000 dr minimum, 15,000 if post-print buyback to 25 nov stays &lt;=hk$120m/day; not on print day; proceeds repay the margin loan first. allocator add-gate o17 closed (fcf&gt;0 fail; ads pass; buyback pending). เกม โซเชียล จีน วีแชท" data-stance="buy">
+    <a class="tile" href="TENCENT80.html" target="_blank" rel="noopener" data-search="tencent80 tencent holdings ltd. set dr · hkex: 0700 china internet watch · medium (unchanged 2026-11-24; o17 add-gate 1 of 3 — fcf fail, buyback hk$0 so far, ads pass) — watch · medium (unchanged 2026-11-23) — watch · medium (down from hold) — 2026-11-19 after q3-2026 results (hkex 18 nov 16:30): the pre-registered fail line (1) was crossed — operating cash flow rmb2.6b (second quarter below rmb65b) and ex-prepayment fcf +rmb16.9b (&lt;+rmb30b). reported fcf -rmb69.1b, net debt rmb13.7b (net cash rmb58.2b in june), capex rmb81.4b. business lines fine: ads +19%, domestic games +11%, cloud +35%, ex-ai non-ifrs op +8%; reported non-ifrs op -6%. proposal to allocator: trim 10,000 dr minimum, 15,000 if post-print buyback to 25 nov stays &lt;=hk$120m/day; not on print day; proceeds repay the margin loan first. allocator add-gate o17 closed (fcf&gt;0 fail; ads pass; buyback pending). เกม โซเชียล จีน วีแชท" data-stance="buy" data-market="cn">
       <div class="tile-top">
         <div class="tk">TENCENT80</div>
         <div class="score"><b>20</b><span>/30</span></div>
@@ -559,7 +568,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Valuation: 5/6"><span class="mb-ax">Valuation</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div><div class="mb-row" title="Future Growth: 4/6"><span class="mb-ax">Future Growth</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Past Performance: 5/6"><span class="mb-ax">Past Performance</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div><div class="mb-row" title="Financial Health: 4/6"><span class="mb-ax">Financial Health</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Dividend: 2/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:33%;background:#f5c842"></span></span></div></div>
       <div class="stance" style="color:#30d97b;border-color:#30d97b">WATCH · Medium</div>
     </a>
-    <a class="tile" href="JD80.html" target="_blank" rel="noopener" data-search="[position details omitted on the public site]" data-stance="buy">
+    <a class="tile" href="JD80.html" target="_blank" rel="noopener" data-search="[position details omitted on the public site]" data-stance="buy" data-market="cn">
       <div class="tile-top">
         <div class="tk">JD80</div>
         <div class="score"><b>19</b><span>/30</span></div>
@@ -569,7 +578,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Valuation: 5/6"><span class="mb-ax">Valuation</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div><div class="mb-row" title="Future Growth: 3/6"><span class="mb-ax">Future Growth</span><span class="mb-track"><span class="mb-fill" style="width:50%;background:#f5c842"></span></span></div><div class="mb-row" title="Past Performance: 3/6"><span class="mb-ax">Past Performance</span><span class="mb-track"><span class="mb-fill" style="width:50%;background:#f5c842"></span></span></div><div class="mb-row" title="Financial Health: 5/6"><span class="mb-ax">Financial Health</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div><div class="mb-row" title="Dividend: 3/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:50%;background:#f5c842"></span></span></div></div>
       <div class="stance" style="color:#30d97b;border-color:#30d97b">WATCH — Medium conviction</div>
     </a>
-    <a class="tile" href="BABA80.html" target="_blank" rel="noopener" data-search="baba80 alibaba group set dr · nyse: baba china internet hold (medium conviction, unchanged) · 2026-11-29: fv $110–145 กลาง $130 = ฿5.53 (+44% จาก ฿3.84) · ไม่เติม (น้ำหนัก 28.9% เกินเพดาน) · o37 ขาย 50,000 dr ≥฿3.95 คงไว้ · ใหม่: คุยออกหุ้นกู้ offshore ปีหน้า (bloomberg 25 พ.ย.) · ทบทวน 10 ธ.ค. อีคอมเมิร์ซ จีน คลาวด์ ค้าปลีกออนไลน์" data-stance="hold">
+    <a class="tile" href="BABA80.html" target="_blank" rel="noopener" data-search="baba80 alibaba group set dr · nyse: baba china internet hold (medium conviction, unchanged) · 2026-11-29: fv $110–145 กลาง $130 = ฿5.53 (+44% จาก ฿3.84) · ไม่เติม (น้ำหนัก 28.9% เกินเพดาน) · o37 ขาย 50,000 dr ≥฿3.95 คงไว้ · ใหม่: คุยออกหุ้นกู้ offshore ปีหน้า (bloomberg 25 พ.ย.) · ทบทวน 10 ธ.ค. อีคอมเมิร์ซ จีน คลาวด์ ค้าปลีกออนไลน์" data-stance="hold" data-market="cn">
       <div class="tile-top">
         <div class="tk">BABA80</div>
         <div class="score"><b>17</b><span>/30</span></div>
@@ -579,7 +588,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Valuation: 4/6"><span class="mb-ax">Valuation</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Future Growth: 5/6"><span class="mb-ax">Future Growth</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div><div class="mb-row" title="Past Performance: 3/6"><span class="mb-ax">Past Performance</span><span class="mb-track"><span class="mb-fill" style="width:50%;background:#f5c842"></span></span></div><div class="mb-row" title="Financial Health: 4/6"><span class="mb-ax">Financial Health</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Dividend: 1/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:17%;background:#f58b42"></span></span></div></div>
       <div class="stance" style="color:#8fa3bf;border-color:#8fa3bf">HOLD</div>
     </a>
-    <a class="tile" href="JD.html" target="_blank" rel="noopener" data-search="jd jd.com nasdaq: jd china internet watch, medium conviction (unchanged). 23 nov 2026: jd80 ฿4.24 / jd $24.90 / 9618.hk hk$97.55 — the post-q3 selloff (-8% in 3 sessions, hsi -6.7% in 9 days) has taken price into the ≤฿4.25 add zone with no new fundamental fact since the 17 nov print. not upgraded to buy: conviction is medium (buy needs high), buyable money is ฿0 (margin loan), allocator/china-concentration block stands, and the macro tape (us correction, fed 9 dec hike odds) is still falling. position closed 2026-07-23. " data-stance="avoid">
+    <a class="tile" href="JD.html" target="_blank" rel="noopener" data-search="jd jd.com nasdaq: jd china internet watch, medium conviction (unchanged). 23 nov 2026: jd80 ฿4.24 / jd $24.90 / 9618.hk hk$97.55 — the post-q3 selloff (-8% in 3 sessions, hsi -6.7% in 9 days) has taken price into the ≤฿4.25 add zone with no new fundamental fact since the 17 nov print. not upgraded to buy: conviction is medium (buy needs high), buyable money is ฿0 (margin loan), allocator/china-concentration block stands, and the macro tape (us correction, fed 9 dec hike odds) is still falling. position closed 2026-07-23. " data-stance="avoid" data-market="cn">
       <div class="tile-top">
         <div class="tk">JD</div>
         <div class="score"><b>17</b><span>/30</span></div>
@@ -589,7 +598,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Valuation: 4/6"><span class="mb-ax">Valuation</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Future Growth: 3/6"><span class="mb-ax">Future Growth</span><span class="mb-track"><span class="mb-fill" style="width:50%;background:#f5c842"></span></span></div><div class="mb-row" title="Past Performance: 3/6"><span class="mb-ax">Past Performance</span><span class="mb-track"><span class="mb-fill" style="width:50%;background:#f5c842"></span></span></div><div class="mb-row" title="Financial Health: 4/6"><span class="mb-ax">Financial Health</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Dividend: 3/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:50%;background:#f5c842"></span></span></div></div>
       <div class="stance" style="color:#e85d5d;border-color:#e85d5d">Watch, Medium conviction</div>
     </a>
-    <a class="tile" href="MEITUAN.html" target="_blank" rel="noopener" data-search="meituan meituan set dr · hkex: 3690 china internet watch (conviction medium, unchanged) -- 23 nov 2026: price fell to ~hk$66.50 (dr ฿2.88), inside tranche-2 zone and 4% above 52-wk low, no meituan-specific news found; market-implied clc margin 2028 now ~12.4% vs base 15%. alibaba sept-quarter quick commerce +22% (decelerating). q3 results (est. ~27 nov, notice not yet seen) are the gate; allocator funding = 0 thb until margin loan repaid, so this is a stance/fv refresh, not a buy order เดลิเวอรี่ อาหาร จีน" data-stance="buy">
+    <a class="tile" href="MEITUAN.html" target="_blank" rel="noopener" data-search="meituan meituan set dr · hkex: 3690 china internet watch (conviction medium, unchanged) -- 23 nov 2026: price fell to ~hk$66.50 (dr ฿2.88), inside tranche-2 zone and 4% above 52-wk low, no meituan-specific news found; market-implied clc margin 2028 now ~12.4% vs base 15%. alibaba sept-quarter quick commerce +22% (decelerating). q3 results (est. ~27 nov, notice not yet seen) are the gate; allocator funding = 0 thb until margin loan repaid, so this is a stance/fv refresh, not a buy order เดลิเวอรี่ อาหาร จีน" data-stance="buy" data-market="cn">
       <div class="tile-top">
         <div class="tk">MEITUAN</div>
         <div class="score"><b>14</b><span>/30</span></div>
@@ -599,7 +608,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Valuation: 4/6"><span class="mb-ax">Valuation</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Future Growth: 4/6"><span class="mb-ax">Future Growth</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Past Performance: 2/6"><span class="mb-ax">Past Performance</span><span class="mb-track"><span class="mb-fill" style="width:33%;background:#f5c842"></span></span></div><div class="mb-row" title="Financial Health: 4/6"><span class="mb-ax">Financial Health</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Dividend: 0/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:0%;background:#f58b42"></span></span></div></div>
       <div class="stance" style="color:#30d97b;border-color:#30d97b">WATCH</div>
     </a>
-    <a class="tile" href="BIDU.html" target="_blank" rel="noopener" data-search="bidu baidu, inc. set dr · nasdaq: bidu china internet watch (medium conviction, ไม่เปลี่ยน) · thesis neither · re-eval 2026-11-23 หลัง rout: ฿2.76 / hk$63.55 / adr $61.90 (ปิด 20 พ.ย., −16% จากวันงบ) ต่ำกว่า net cash กว้าง 13–17% แต่ไม่มีข้อมูลพื้นฐานใหม่ตั้งแต่งบ q3 (16 พ.ย.): รายได้รวม −1% (gate 0/2), โฆษณา −22%, fcf −rmb4.6b. ทริกเกอร์ทบทวน thesis (&lt;฿2.8) ถูกแตะ — ทบทวนแล้ว: rout ระดับตลาด + กฎ bis 16 พ.ย. ไม่ใช่ข่าวเฉพาะบริษัท จึงไม่เปลี่ยน stance. รอปันผลแรกก่อน 31 ธ.ค. และงบ q4 ~ก.พ. 2027. ไม่เคยถือ; เงินซื้อ ฿0 เสิร์ชเอนจิน เอไอ จีน รถไร้คนขับ" data-stance="watch">
+    <a class="tile" href="BIDU.html" target="_blank" rel="noopener" data-search="bidu baidu, inc. set dr · nasdaq: bidu china internet watch (medium conviction, ไม่เปลี่ยน) · thesis neither · re-eval 2026-11-23 หลัง rout: ฿2.76 / hk$63.55 / adr $61.90 (ปิด 20 พ.ย., −16% จากวันงบ) ต่ำกว่า net cash กว้าง 13–17% แต่ไม่มีข้อมูลพื้นฐานใหม่ตั้งแต่งบ q3 (16 พ.ย.): รายได้รวม −1% (gate 0/2), โฆษณา −22%, fcf −rmb4.6b. ทริกเกอร์ทบทวน thesis (&lt;฿2.8) ถูกแตะ — ทบทวนแล้ว: rout ระดับตลาด + กฎ bis 16 พ.ย. ไม่ใช่ข่าวเฉพาะบริษัท จึงไม่เปลี่ยน stance. รอปันผลแรกก่อน 31 ธ.ค. และงบ q4 ~ก.พ. 2027. ไม่เคยถือ; เงินซื้อ ฿0 เสิร์ชเอนจิน เอไอ จีน รถไร้คนขับ" data-stance="watch" data-market="cn">
       <div class="tile-top">
         <div class="tk">BIDU</div>
         <div class="score"><b>13</b><span>/30</span></div>
@@ -612,7 +621,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Medical Devices<span>1</span></div>
   <div class="grid">
-    <a class="tile" href="ISRG.html" target="_blank" rel="noopener" data-search="isrg intuitive surgical nasdaq: isrg · set dr: isrg80 medical devices watch (medium) — 2026-11-23. price $399.05 now at the add zone, but market-wide de-rating (not thesis break); medium conviction, new small negatives (3-5% instrument price cut, sis retrial), buyable money ฿0 หุ่นยนต์ผ่าตัด การแพทย์" data-stance="buy">
+    <a class="tile" href="ISRG.html" target="_blank" rel="noopener" data-search="isrg intuitive surgical nasdaq: isrg · set dr: isrg80 medical devices watch (medium) — 2026-11-23. price $399.05 now at the add zone, but market-wide de-rating (not thesis break); medium conviction, new small negatives (3-5% instrument price cut, sis retrial), buyable money ฿0 หุ่นยนต์ผ่าตัด การแพทย์" data-stance="buy" data-market="us">
       <div class="tile-top">
         <div class="tk">ISRG</div>
         <div class="score"><b>21</b><span>/30</span></div>
@@ -625,7 +634,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Consumer Discretionary / Fintech<span>1</span></div>
   <div class="grid">
-    <a class="tile" href="MELI.html" target="_blank" rel="noopener" data-search="meli mercadolibre, inc. nasdaq: meli · set dr: meli06 consumer discretionary / fintech watch · conviction medium (เท่าเดิม) · 🚀 high growth · de-rating ตลาด + brl อ่อน ไม่ใช่ thesis พัง; margin gate 8% ยังไม่ผ่าน " data-stance="watch">
+    <a class="tile" href="MELI.html" target="_blank" rel="noopener" data-search="meli mercadolibre, inc. nasdaq: meli · set dr: meli06 consumer discretionary / fintech watch · conviction medium (เท่าเดิม) · 🚀 high growth · de-rating ตลาด + brl อ่อน ไม่ใช่ thesis พัง; margin gate 8% ยังไม่ผ่าน " data-stance="watch" data-market="us">
       <div class="tile-top">
         <div class="tk">MELI</div>
         <div class="score"><b>21</b><span>/30</span></div>
@@ -638,7 +647,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Information Technology<span>1</span></div>
   <div class="grid">
-    <a class="tile" href="AVGO80.html" target="_blank" rel="noopener" data-search="[position details omitted on the public site]" data-stance="buy">
+    <a class="tile" href="AVGO80.html" target="_blank" rel="noopener" data-search="[position details omitted on the public site]" data-stance="buy" data-market="us">
       <div class="tile-top">
         <div class="tk">AVGO80</div>
         <div class="score"><b>20</b><span>/30</span></div>
@@ -651,7 +660,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Autos &amp; EV<span>2</span></div>
   <div class="grid">
-    <a class="tile" href="CATL01.html" target="_blank" rel="noopener" data-search="catl01 catl (contemporary amperex) set dr (bls, ratio 440:1, อ้างอิง h-share) · sehk: 3750 · szse: 300750 autos &amp; ev hold — conviction low · ห้ามเติม · ขนาดไม้ trim (high) (rev u 25 พ.ย. 23:00) แบตเตอรี่ ลิเทียม อีวี จีน" data-stance="hold">
+    <a class="tile" href="CATL01.html" target="_blank" rel="noopener" data-search="catl01 catl (contemporary amperex) set dr (bls, ratio 440:1, อ้างอิง h-share) · sehk: 3750 · szse: 300750 autos &amp; ev hold — conviction low · ห้ามเติม · ขนาดไม้ trim (high) (rev u 25 พ.ย. 23:00) แบตเตอรี่ ลิเทียม อีวี จีน" data-stance="hold" data-market="cn">
       <div class="tile-top">
         <div class="tk">CATL01</div>
         <div class="score"><b>20</b><span>/30</span></div>
@@ -661,7 +670,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Valuation: 6/6"><span class="mb-ax">Valuation</span><span class="mb-track"><span class="mb-fill" style="width:100%;background:#00c4b4"></span></span></div><div class="mb-row" title="Future Growth: 3/6"><span class="mb-ax">Future Growth</span><span class="mb-track"><span class="mb-fill" style="width:50%;background:#f5c842"></span></span></div><div class="mb-row" title="Past Performance: 4/6"><span class="mb-ax">Past Performance</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Financial Health: 5/6"><span class="mb-ax">Financial Health</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div><div class="mb-row" title="Dividend: 2/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:33%;background:#f5c842"></span></span></div></div>
       <div class="stance" style="color:#8fa3bf;border-color:#8fa3bf">HOLD — conviction Low · ห้ามเติม · ขนาดไม้ TRIM</div>
     </a>
-    <a class="tile" href="BYDCOM01.html" target="_blank" rel="noopener" data-search="bydcom01 byd company set dr · hkex: 1211 autos &amp; ev hold — no adds (agent, low conviction, q3 refresh 2026-11-24, unchanged). thesis intact on one leg only: exports ytd oct 1,513,154 (+94%) vs domestic ytd ≈ −28% [computed from hkex monthly announcements]. q3 numbers re-verified line-by-line vs hkex third quarterly report pdf (all match). new from the pdf: q3 capex ¥42.7b → q3 fcf −¥25.5b (9m −¥32.9b); bills payable +251% is vs dec-25 and trade+other payables fell, so the 3 payable lines are only +4.3% (form shift to bills, not more supplier funding) but payable days still ~127 vs 60-day pledge. dr ฿0.60 / hk$60.30 = new low, dr at nav (+0.2%). position 800,000 @ ฿0.8375 ≈ −28%. nearest break line: fy sell rule (inventory ≥¥200b and q4 gross profit/car ≤¥30,000) — q3 was ¥30,148, 0.5% away. next tests: nov sales ~1 dec, commission reply mid-dec, miit supplier-payment reports 31 jan 2027, fy26 results (2027-03-31). รถยนต์ไฟฟ้า อีวี จีน แบตเตอรี่" data-stance="avoid">
+    <a class="tile" href="BYDCOM01.html" target="_blank" rel="noopener" data-search="bydcom01 byd company set dr · hkex: 1211 autos &amp; ev hold — no adds (agent, low conviction, q3 refresh 2026-11-24, unchanged). thesis intact on one leg only: exports ytd oct 1,513,154 (+94%) vs domestic ytd ≈ −28% [computed from hkex monthly announcements]. q3 numbers re-verified line-by-line vs hkex third quarterly report pdf (all match). new from the pdf: q3 capex ¥42.7b → q3 fcf −¥25.5b (9m −¥32.9b); bills payable +251% is vs dec-25 and trade+other payables fell, so the 3 payable lines are only +4.3% (form shift to bills, not more supplier funding) but payable days still ~127 vs 60-day pledge. dr ฿0.60 / hk$60.30 = new low, dr at nav (+0.2%). position 800,000 @ ฿0.8375 ≈ −28%. nearest break line: fy sell rule (inventory ≥¥200b and q4 gross profit/car ≤¥30,000) — q3 was ¥30,148, 0.5% away. next tests: nov sales ~1 dec, commission reply mid-dec, miit supplier-payment reports 31 jan 2027, fy26 results (2027-03-31). รถยนต์ไฟฟ้า อีวี จีน แบตเตอรี่" data-stance="avoid" data-market="cn">
       <div class="tile-top">
         <div class="tk">BYDCOM01</div>
         <div class="score"><b>17</b><span>/30</span></div>
@@ -674,7 +683,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Insurance<span>1</span></div>
   <div class="grid">
-    <a class="tile" href="PINGAN80.html" target="_blank" rel="noopener" data-search="pingan80 ping an insurance hkex: 2318 · sse: 601318 insurance watch · medium-low (was hold) — position closed 25 nov (600k dr, realized -฿80k gross). headline opat +8.3% hides ex-asset-management -6.3%; cgb near 1.5%. no re-buy at ฿2.18. ประกัน ประกันภัย การเงิน จีน" data-stance="buy">
+    <a class="tile" href="PINGAN80.html" target="_blank" rel="noopener" data-search="pingan80 ping an insurance hkex: 2318 · sse: 601318 insurance watch · medium-low (was hold) — position closed 25 nov (600k dr, realized -฿80k gross). headline opat +8.3% hides ex-asset-management -6.3%; cgb near 1.5%. no re-buy at ฿2.18. ประกัน ประกันภัย การเงิน จีน" data-stance="buy" data-market="cn">
       <div class="tile-top">
         <div class="tk">PINGAN80</div>
         <div class="score"><b>20</b><span>/30</span></div>
@@ -687,7 +696,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">HK/China Luxury-Retail Landlord<span>1</span></div>
   <div class="grid">
-    <a class="tile" href="HANGLUNG.html" target="_blank" rel="noopener" data-search="hanglung hang lung properties limited hkex: 0101 (no thai dr found) hk/china luxury-retail landlord watch (smartmall 2026-09-18 · downgraded from stock-agent buy 08-01 @7.29 · trigger check 2026-11-24: no buyback per hkex monthly return to 31 oct + no filings since 5 nov; fy2026 final dividend not yet announced — stays watch) อสังหา ห้างสรรพสินค้า ฮ่องกง" data-stance="buy">
+    <a class="tile" href="HANGLUNG.html" target="_blank" rel="noopener" data-search="hanglung hang lung properties limited hkex: 0101 (no thai dr found) hk/china luxury-retail landlord watch (smartmall 2026-09-18 · downgraded from stock-agent buy 08-01 @7.29 · trigger check 2026-11-24: no buyback per hkex monthly return to 31 oct + no filings since 5 nov; fy2026 final dividend not yet announced — stays watch) อสังหา ห้างสรรพสินค้า ฮ่องกง" data-stance="buy" data-market="cn">
       <div class="tile-top">
         <div class="tk">HANGLUNG</div>
         <div class="score"><b>19</b><span>/30</span></div>
@@ -700,7 +709,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Consumer Discretionary<span>4</span></div>
   <div class="grid">
-    <a class="tile" href="LULU.html" target="_blank" rel="noopener" data-search="lulu lululemon athletica inc. nasdaq: lulu · set dr: lulu06 consumer discretionary avoid — medium-high conviction (คงสถานะ รีวิว 23 พ.ย. 2026 หลัง us rout — lulu −3% สัปดาห์ 16–20 พ.ย. = market beta ไม่ใช่ thesis ใหม่ · ราคา $102.62 ≈ fv ~$105 ไม่มี mos · งบ q3 คาด ~9–10 ธ.ค. · สภา 4-0 ไม่ซื้อ 16 ก.ย.) · ❌ neither · ไม่เคยถือ ไม่อยู่ใน watchlist " data-stance="avoid">
+    <a class="tile" href="LULU.html" target="_blank" rel="noopener" data-search="lulu lululemon athletica inc. nasdaq: lulu · set dr: lulu06 consumer discretionary avoid — medium-high conviction (คงสถานะ รีวิว 23 พ.ย. 2026 หลัง us rout — lulu −3% สัปดาห์ 16–20 พ.ย. = market beta ไม่ใช่ thesis ใหม่ · ราคา $102.62 ≈ fv ~$105 ไม่มี mos · งบ q3 คาด ~9–10 ธ.ค. · สภา 4-0 ไม่ซื้อ 16 ก.ย.) · ❌ neither · ไม่เคยถือ ไม่อยู่ใน watchlist " data-stance="avoid" data-market="us">
       <div class="tile-top">
         <div class="tk">LULU</div>
         <div class="score"><b>19</b><span>/30</span></div>
@@ -710,7 +719,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Valuation: 6/6"><span class="mb-ax">Valuation</span><span class="mb-track"><span class="mb-fill" style="width:100%;background:#00c4b4"></span></span></div><div class="mb-row" title="Future Growth: 1/6"><span class="mb-ax">Future Growth</span><span class="mb-track"><span class="mb-fill" style="width:17%;background:#f58b42"></span></span></div><div class="mb-row" title="Past Performance: 2/6"><span class="mb-ax">Past Performance</span><span class="mb-track"><span class="mb-fill" style="width:33%;background:#f5c842"></span></span></div><div class="mb-row" title="Financial Health: 6/6"><span class="mb-ax">Financial Health</span><span class="mb-track"><span class="mb-fill" style="width:100%;background:#00c4b4"></span></span></div><div class="mb-row" title="Dividend: 0/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:0%;background:#f58b42"></span></span></div></div>
       <div class="stance" style="color:#e85d5d;border-color:#e85d5d">AVOID — Medium-High conviction</div>
     </a>
-    <a class="tile" href="MCD.html" target="_blank" rel="noopener" data-search="mcd mcdonald&#x27;s corporation nyse: mcd consumer discretionary watch · conviction medium · 💰 cash cow (passes every test, but narrowly) — the business is buy-quality at a watch-quality moment for this investor. not held, never held, not on the watchlist. if the offshore account and the cash existed today, this would be a buy at ≤$240 with medium conviction; it is a watch because the entry route does not yet exist and the traffic inflection is not confirmed. " data-stance="buy">
+    <a class="tile" href="MCD.html" target="_blank" rel="noopener" data-search="mcd mcdonald&#x27;s corporation nyse: mcd consumer discretionary watch · conviction medium · 💰 cash cow (passes every test, but narrowly) — the business is buy-quality at a watch-quality moment for this investor. not held, never held, not on the watchlist. if the offshore account and the cash existed today, this would be a buy at ≤$240 with medium conviction; it is a watch because the entry route does not yet exist and the traffic inflection is not confirmed. " data-stance="buy" data-market="us">
       <div class="tile-top">
         <div class="tk">MCD</div>
         <div class="score"><b>18</b><span>/30</span></div>
@@ -720,7 +729,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Valuation: 4/6"><span class="mb-ax">Valuation</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Future Growth: 2/6"><span class="mb-ax">Future Growth</span><span class="mb-track"><span class="mb-fill" style="width:33%;background:#f5c842"></span></span></div><div class="mb-row" title="Past Performance: 4/6"><span class="mb-ax">Past Performance</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Financial Health: 3/6"><span class="mb-ax">Financial Health</span><span class="mb-track"><span class="mb-fill" style="width:50%;background:#f5c842"></span></span></div><div class="mb-row" title="Dividend: 5/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div></div>
       <div class="stance" style="color:#30d97b;border-color:#30d97b">WATCH · conviction Medium · 💰 CASH COW</div>
     </a>
-    <a class="tile" href="NKE.html" target="_blank" rel="noopener" data-search="nke nike, inc. nyse: nke consumer discretionary watch at $32.92 (inside fv $26–36; fy27 guide rev down hsd, eps $1.15–1.35; fy28 eps down again; fy31 target $3.0–3.5; dividend uncovered) · conviction low-medium · council: 2 watch / 1 toohard / 1 pass รองเท้า กีฬา เสื้อผ้า" data-stance="watch">
+    <a class="tile" href="NKE.html" target="_blank" rel="noopener" data-search="nke nike, inc. nyse: nke consumer discretionary watch at $32.92 (inside fv $26–36; fy27 guide rev down hsd, eps $1.15–1.35; fy28 eps down again; fy31 target $3.0–3.5; dividend uncovered) · conviction low-medium · council: 2 watch / 1 toohard / 1 pass รองเท้า กีฬา เสื้อผ้า" data-stance="watch" data-market="us">
       <div class="tile-top">
         <div class="tk">NKE</div>
         <div class="score"><b>13</b><span>/30</span></div>
@@ -730,7 +739,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Valuation: 3/6"><span class="mb-ax">Valuation</span><span class="mb-track"><span class="mb-fill" style="width:50%;background:#f5c842"></span></span></div><div class="mb-row" title="Future Growth: 1/6"><span class="mb-ax">Future Growth</span><span class="mb-track"><span class="mb-fill" style="width:17%;background:#f58b42"></span></span></div><div class="mb-row" title="Past Performance: 2/6"><span class="mb-ax">Past Performance</span><span class="mb-track"><span class="mb-fill" style="width:33%;background:#f5c842"></span></span></div><div class="mb-row" title="Financial Health: 4/6"><span class="mb-ax">Financial Health</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Dividend: 3/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:50%;background:#f5c842"></span></span></div></div>
       <div class="stance" style="color:#f5c842;border-color:#f5c842">WATCH at $32.92</div>
     </a>
-    <a class="tile" href="XPENG.html" target="_blank" rel="noopener" data-search="xpeng xpeng inc. (小鵬汽車) set dr · hkex: 9868 · nyse: xpev consumer discretionary watch (medium) 4/10 — คงเดิม 23 พ.ย. 2026: ราคาร่วงเข้าโซน mos 25% (dr ฿1.49 / hk$34.32) จาก us rout แต่ธุรกิจไม่เปลี่ยนจากงบ q3 · เกณฑ์ buy ผ่าน 1.5/4 · ตัดสินที่ยอดส่งมอบ พ.ย. (1 ธ.ค.) และ q4 (1 ม.ค. 2027) · เงินซื้อ ฿0 (margin loan kss) → ไม่ใช่คำสั่งซื้อ. " data-stance="buy">
+    <a class="tile" href="XPENG.html" target="_blank" rel="noopener" data-search="xpeng xpeng inc. (小鵬汽車) set dr · hkex: 9868 · nyse: xpev consumer discretionary watch (medium) 4/10 — คงเดิม 23 พ.ย. 2026: ราคาร่วงเข้าโซน mos 25% (dr ฿1.49 / hk$34.32) จาก us rout แต่ธุรกิจไม่เปลี่ยนจากงบ q3 · เกณฑ์ buy ผ่าน 1.5/4 · ตัดสินที่ยอดส่งมอบ พ.ย. (1 ธ.ค.) และ q4 (1 ม.ค. 2027) · เงินซื้อ ฿0 (margin loan kss) → ไม่ใช่คำสั่งซื้อ. " data-stance="buy" data-market="cn">
       <div class="tile-top">
         <div class="tk">XPENG</div>
         <div class="score"><b>12</b><span>/30</span></div>
@@ -743,7 +752,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Software<span>1</span></div>
   <div class="grid">
-    <a class="tile" href="PLTR.html" target="_blank" rel="noopener" data-search="pltr palantir technologies set dr · nasdaq: pltr software watch · medium conviction (unchanged) — market-wide de-rating, thesis intact, still above fv band เอไอ ข้อมูล ซอฟต์แวร์ รัฐบาล" data-stance="watch">
+    <a class="tile" href="PLTR.html" target="_blank" rel="noopener" data-search="pltr palantir technologies set dr · nasdaq: pltr software watch · medium conviction (unchanged) — market-wide de-rating, thesis intact, still above fv band เอไอ ข้อมูล ซอฟต์แวร์ รัฐบาล" data-stance="watch" data-market="us">
       <div class="tile-top">
         <div class="tk">PLTR</div>
         <div class="score"><b>19</b><span>/30</span></div>
@@ -756,7 +765,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Financials / Fintech<span>1</span></div>
   <div class="grid">
-    <a class="tile" href="PYPL.html" target="_blank" rel="noopener" data-search="pypl paypal holdings, inc. nasdaq: pypl · set dr: pypl06 financials / fintech watch · conviction medium (ไม่เปลี่ยน — ราคาร่วงเป็น $53.29 ตามตลาด (−10% 1 สัปดาห์) ไม่มีข่าว pypl ใหม่; q3 guide ขึ้นแต่คุณภาพกำไรต่ำ) · ไม่เคยถือ · buyable money ฿0 " data-stance="buy">
+    <a class="tile" href="PYPL.html" target="_blank" rel="noopener" data-search="pypl paypal holdings, inc. nasdaq: pypl · set dr: pypl06 financials / fintech watch · conviction medium (ไม่เปลี่ยน — ราคาร่วงเป็น $53.29 ตามตลาด (−10% 1 สัปดาห์) ไม่มีข่าว pypl ใหม่; q3 guide ขึ้นแต่คุณภาพกำไรต่ำ) · ไม่เคยถือ · buyable money ฿0 " data-stance="buy" data-market="us">
       <div class="tile-top">
         <div class="tk">PYPL</div>
         <div class="score"><b>19</b><span>/30</span></div>
@@ -769,7 +778,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Public-Safety Tech (TASER + body-cam + SaaS)<span>1</span></div>
   <div class="grid">
-    <a class="tile" href="AXON.html" target="_blank" rel="noopener" data-search="axon axon enterprise nasdaq: axon public-safety tech (taser + body-cam + saas) watch (ladder armed) · 🚀 high growth · conviction medium (unchanged 23 nov). $291 = 52-wk low from market-wide de-rating (s&amp;p/nasdaq correction) — no new company-specific thesis break since q3; s&amp;s +43%, arr +40% intact; fcf 9m −$75m and inventory $579m unresolved. กล้องตำรวจ อาวุธ ความปลอดภัย" data-stance="watch">
+    <a class="tile" href="AXON.html" target="_blank" rel="noopener" data-search="axon axon enterprise nasdaq: axon public-safety tech (taser + body-cam + saas) watch (ladder armed) · 🚀 high growth · conviction medium (unchanged 23 nov). $291 = 52-wk low from market-wide de-rating (s&amp;p/nasdaq correction) — no new company-specific thesis break since q3; s&amp;s +43%, arr +40% intact; fcf 9m −$75m and inventory $579m unresolved. กล้องตำรวจ อาวุธ ความปลอดภัย" data-stance="watch" data-market="us">
       <div class="tile-top">
         <div class="tk">AXON</div>
         <div class="score"><b>18</b><span>/30</span></div>
@@ -782,7 +791,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Consumer Staples<span>1</span></div>
   <div class="grid">
-    <a class="tile" href="CPALL.html" target="_blank" rel="noopener" data-search="cpall cp all public company limited set: cpall consumer staples buy · conviction medium · staged entry (no position yet) — re-eval 2026-11-06: price bounced +5.1% to ฿46.25 on 5 nov (defensive rotation, unconfirmed), back into tranche 1 low edge; no thesis change " data-stance="buy">
+    <a class="tile" href="CPALL.html" target="_blank" rel="noopener" data-search="cpall cp all public company limited set: cpall consumer staples buy · conviction medium · staged entry (no position yet) — re-eval 2026-11-06: price bounced +5.1% to ฿46.25 on 5 nov (defensive rotation, unconfirmed), back into tranche 1 low edge; no thesis change " data-stance="buy" data-market="th">
       <div class="tile-top">
         <div class="tk">CPALL</div>
         <div class="score"><b>18</b><span>/30</span></div>
@@ -795,7 +804,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Interactive Media &amp; Services<span>2</span></div>
   <div class="grid">
-    <a class="tile" href="KUAISH01.html" target="_blank" rel="noopener" data-search="kuaish01 kuaishou technology (快手) set dr · hkex: 1024 interactive media &amp; services avoid (medium conviction) — downgraded from watch on 2026-11-21 after the q3&#x27;26 print (hkex, 19 nov). of the six tests pre-registered on 16 nov only one passed: ads -11.1% yoy (needed ≥ -4.5%; also through the -8% walk-away line), gross margin 48.2% (needed ≥ 50%), adjusted net rmb0.79b (pass, but only because sbc add-backs doubled to rmb1.41b — ifrs net loss rmb959m, operating loss rmb635m), kling revenue not disclosed, no fy27 capex guide, no numeric q4 guide (&#x27;revenue and profitability may continue to be under pressure&#x27;). the written rule was &#x27;pass ≤2 → avoid&#x27;. new information the market did not have: time spent per dau fell yoy and management flagged &#x27;softness in our traffic trajectory&#x27;. 1024.hk closed hk$20.42 (-11.37%) on 20 nov and hk$20.10 on 23 nov (hsi -0.1%) vs peers averaging -1.5%. not held; avoid here means do not rotate another china holding into it. re-confirmed 2026-11-23 (no new filing; hk did not follow the us rout). filing-verified 2026-11-24 (hkex pdf read directly): all q3 figures match; buyback resumed 20 and 23 nov (hk$321m); o33 price leg (≤฿1.24) is met at ฿1.10 but the dps leg is untestable until ~late mar 2027 and both council gates failed — stance unchanged. วิดีโอสั้น จีน โซเชียล" data-stance="avoid">
+    <a class="tile" href="KUAISH01.html" target="_blank" rel="noopener" data-search="kuaish01 kuaishou technology (快手) set dr · hkex: 1024 interactive media &amp; services avoid (medium conviction) — downgraded from watch on 2026-11-21 after the q3&#x27;26 print (hkex, 19 nov). of the six tests pre-registered on 16 nov only one passed: ads -11.1% yoy (needed ≥ -4.5%; also through the -8% walk-away line), gross margin 48.2% (needed ≥ 50%), adjusted net rmb0.79b (pass, but only because sbc add-backs doubled to rmb1.41b — ifrs net loss rmb959m, operating loss rmb635m), kling revenue not disclosed, no fy27 capex guide, no numeric q4 guide (&#x27;revenue and profitability may continue to be under pressure&#x27;). the written rule was &#x27;pass ≤2 → avoid&#x27;. new information the market did not have: time spent per dau fell yoy and management flagged &#x27;softness in our traffic trajectory&#x27;. 1024.hk closed hk$20.42 (-11.37%) on 20 nov and hk$20.10 on 23 nov (hsi -0.1%) vs peers averaging -1.5%. not held; avoid here means do not rotate another china holding into it. re-confirmed 2026-11-23 (no new filing; hk did not follow the us rout). filing-verified 2026-11-24 (hkex pdf read directly): all q3 figures match; buyback resumed 20 and 23 nov (hk$321m); o33 price leg (≤฿1.24) is met at ฿1.10 but the dps leg is untestable until ~late mar 2027 and both council gates failed — stance unchanged. วิดีโอสั้น จีน โซเชียล" data-stance="avoid" data-market="cn">
       <div class="tile-top">
         <div class="tk">KUAISH01</div>
         <div class="score"><b>18</b><span>/30</span></div>
@@ -805,7 +814,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Value: 6/6"><span class="mb-ax">Value</span><span class="mb-track"><span class="mb-fill" style="width:100%;background:#00c4b4"></span></span></div><div class="mb-row" title="Future: 1/6"><span class="mb-ax">Future</span><span class="mb-track"><span class="mb-fill" style="width:17%;background:#f58b42"></span></span></div><div class="mb-row" title="Past: 2/6"><span class="mb-ax">Past</span><span class="mb-track"><span class="mb-fill" style="width:33%;background:#f5c842"></span></span></div><div class="mb-row" title="Health: 6/6"><span class="mb-ax">Health</span><span class="mb-track"><span class="mb-fill" style="width:100%;background:#00c4b4"></span></span></div><div class="mb-row" title="Dividend: 2/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:33%;background:#f5c842"></span></span></div></div>
       <div class="stance" style="color:#e85d5d;border-color:#e85d5d">AVOID</div>
     </a>
-    <a class="tile" href="1024.html" target="_blank" rel="noopener" data-search="1024 kuaishou technology (快手) set dr · hkex: 1024 interactive media &amp; services avoid at this price (medium conviction) — sold out 2026-09-01 at ฿1.8449 (+฿15,471 realized); that exit has since added ฿42,971 of avoided loss. q2&#x27;26 profit drop is 55% sticky gross-margin reset (cogs) vs only 45% reversible r&amp;d, and incremental gross margin on the growing segments is negative. kling still dilutive at 0.30x spend-to-revenue. วิดีโอสั้น จีน โซเชียล" data-stance="avoid">
+    <a class="tile" href="1024.html" target="_blank" rel="noopener" data-search="1024 kuaishou technology (快手) set dr · hkex: 1024 interactive media &amp; services avoid at this price (medium conviction) — sold out 2026-09-01 at ฿1.8449 (+฿15,471 realized); that exit has since added ฿42,971 of avoided loss. q2&#x27;26 profit drop is 55% sticky gross-margin reset (cogs) vs only 45% reversible r&amp;d, and incremental gross margin on the growing segments is negative. kling still dilutive at 0.30x spend-to-revenue. วิดีโอสั้น จีน โซเชียล" data-stance="avoid" data-market="cn">
       <div class="tile-top">
         <div class="tk">1024</div>
         <div class="score"><b>16</b><span>/30</span></div>
@@ -818,7 +827,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Consumer Discretionary — IP Toys<span>1</span></div>
   <div class="grid">
-    <a class="tile" href="POPMART.html" target="_blank" rel="noopener" data-search="popmart pop mart international group hkex: 9992 consumer discretionary — ip toys watch · low conviction (unchanged, 11-23 re-eval) — no new filing since q3 update (27 oct: rev -45–50%); price ≈hk$140 vs fv mid ~hk$135, no mos; buyback running in nov, china oct retail +0.4% soft; buyable money ฿0 · not a buy ของเล่น ฟิกเกอร์ ลาบูบู้ จีน" data-stance="buy">
+    <a class="tile" href="POPMART.html" target="_blank" rel="noopener" data-search="popmart pop mart international group hkex: 9992 consumer discretionary — ip toys watch · low conviction (unchanged, 11-23 re-eval) — no new filing since q3 update (27 oct: rev -45–50%); price ≈hk$140 vs fv mid ~hk$135, no mos; buyback running in nov, china oct retail +0.4% soft; buyable money ฿0 · not a buy ของเล่น ฟิกเกอร์ ลาบูบู้ จีน" data-stance="buy" data-market="cn">
       <div class="tile-top">
         <div class="tk">POPMART</div>
         <div class="score"><b>18</b><span>/30</span></div>
@@ -831,7 +840,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Education<span>1</span></div>
   <div class="grid">
-    <a class="tile" href="SISB.html" target="_blank" rel="noopener" data-search="sisb sisb pcl set: sisb education watch · medium — ไม่ซื้อที่ ฿8.18 (24 พ.ย. 2026) · กฎ ≤4,400 = kill ทำงานแล้ว (นักเรียน 4,374) · กลับเป็น buy ได้เมื่อราคา ≤฿7.20 และนักเรียนสิ้นปี ≥4,400 โรงเรียน นานาชาติ ไทย การศึกษา" data-stance="buy">
+    <a class="tile" href="SISB.html" target="_blank" rel="noopener" data-search="sisb sisb pcl set: sisb education watch · medium — ไม่ซื้อที่ ฿8.18 (24 พ.ย. 2026) · กฎ ≤4,400 = kill ทำงานแล้ว (นักเรียน 4,374) · กลับเป็น buy ได้เมื่อราคา ≤฿7.20 และนักเรียนสิ้นปี ≥4,400 โรงเรียน นานาชาติ ไทย การศึกษา" data-stance="buy" data-market="th">
       <div class="tile-top">
         <div class="tk">SISB</div>
         <div class="score"><b>18</b><span>/30</span></div>
@@ -844,7 +853,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Industrials<span>4</span></div>
   <div class="grid">
-    <a class="tile" href="VRT.html" target="_blank" rel="noopener" data-search="vrt vertiv holdings co nyse: vrt industrials buy (high-growth) — in the add-zone ahead of q2&#x27;26 print ดาต้าเซ็นเตอร์ ระบายความร้อน เอไอ" data-stance="buy">
+    <a class="tile" href="VRT.html" target="_blank" rel="noopener" data-search="vrt vertiv holdings co nyse: vrt industrials buy (high-growth) — in the add-zone ahead of q2&#x27;26 print ดาต้าเซ็นเตอร์ ระบายความร้อน เอไอ" data-stance="buy" data-market="us">
       <div class="tile-top">
         <div class="tk">VRT</div>
         <div class="score"><b>18</b><span>/30</span></div>
@@ -854,7 +863,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Valuation: 3/6"><span class="mb-ax">Valuation</span><span class="mb-track"><span class="mb-fill" style="width:50%;background:#f5c842"></span></span></div><div class="mb-row" title="Future Growth: 6/6"><span class="mb-ax">Future Growth</span><span class="mb-track"><span class="mb-fill" style="width:100%;background:#00c4b4"></span></span></div><div class="mb-row" title="Past Performance: 5/6"><span class="mb-ax">Past Performance</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div><div class="mb-row" title="Financial Health: 4/6"><span class="mb-ax">Financial Health</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Dividend: 0/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:0%;background:#f58b42"></span></span></div></div>
       <div class="stance" style="color:#30d97b;border-color:#30d97b">BUY</div>
     </a>
-    <a class="tile" href="RKLB80.html" target="_blank" rel="noopener" data-search="rklb80 rocket lab corporation nasdaq: rklb industrials watch (ยังไม่ซื้อ) · conviction medium · 🚀 high growth · ไม่เคยถือจริง · market-wide de-rating ไม่ใช่ thesis พัง — งบ q3 ดีกว่า guide แต่ dilution ใหญ่ + neutron ยังไม่มีวัน · เงินซื้อได้ ฿0 " data-stance="watch">
+    <a class="tile" href="RKLB80.html" target="_blank" rel="noopener" data-search="rklb80 rocket lab corporation nasdaq: rklb industrials watch (ยังไม่ซื้อ) · conviction medium · 🚀 high growth · ไม่เคยถือจริง · market-wide de-rating ไม่ใช่ thesis พัง — งบ q3 ดีกว่า guide แต่ dilution ใหญ่ + neutron ยังไม่มีวัน · เงินซื้อได้ ฿0 " data-stance="watch" data-market="us">
       <div class="tile-top">
         <div class="tk">RKLB80</div>
         <div class="score"><b>16</b><span>/30</span></div>
@@ -864,7 +873,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Valuation: 4/6"><span class="mb-ax">Valuation</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Future Growth: 5/6"><span class="mb-ax">Future Growth</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div><div class="mb-row" title="Past Performance: 4/6"><span class="mb-ax">Past Performance</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div><div class="mb-row" title="Financial Health: 3/6"><span class="mb-ax">Financial Health</span><span class="mb-track"><span class="mb-fill" style="width:50%;background:#f5c842"></span></span></div><div class="mb-row" title="Dividend: 0/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:0%;background:#f58b42"></span></span></div></div>
       <div class="stance" style="color:#f5c842;border-color:#f5c842">Watch</div>
     </a>
-    <a class="tile" href="AOT.html" target="_blank" rel="noopener" data-search="aot airports of thailand pcl set: aot industrials watch · conviction medium-high · ❌ neither bucket (ไม่ใช่ cash cow: yield 1.30% + p/e ~47x trailing · ไม่ใช่ high growth: รายได้ 9m −1.39%) " data-stance="watch">
+    <a class="tile" href="AOT.html" target="_blank" rel="noopener" data-search="aot airports of thailand pcl set: aot industrials watch · conviction medium-high · ❌ neither bucket (ไม่ใช่ cash cow: yield 1.30% + p/e ~47x trailing · ไม่ใช่ high growth: รายได้ 9m −1.39%) " data-stance="watch" data-market="th">
       <div class="tile-top">
         <div class="tk">AOT</div>
         <div class="score"><b>15</b><span>/30</span></div>
@@ -874,7 +883,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Value: 3/6"><span class="mb-ax">Value</span><span class="mb-track"><span class="mb-fill" style="width:50%;background:#f5c842"></span></span></div><div class="mb-row" title="Future: 3/6"><span class="mb-ax">Future</span><span class="mb-track"><span class="mb-fill" style="width:50%;background:#f5c842"></span></span></div><div class="mb-row" title="Past: 2/6"><span class="mb-ax">Past</span><span class="mb-track"><span class="mb-fill" style="width:33%;background:#f5c842"></span></span></div><div class="mb-row" title="Health: 5/6"><span class="mb-ax">Health</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div><div class="mb-row" title="Dividend: 2/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:33%;background:#f5c842"></span></span></div></div>
       <div class="stance" style="color:#f5c842;border-color:#f5c842">Watch · conviction Medium-High · ❌ neither bucket</div>
     </a>
-    <a class="tile" href="RKLB.html" target="_blank" rel="noopener" data-search="rklb rocket lab corporation nasdaq: rklb industrials watch (คงเดิม) — ตัวเต็ง growth seat นอกจีน แต่ราคา $80.25 ขยับขึ้นไปครึ่งบนของกรอบ fv $70-85 ใน 3 วัน โดยไม่มีปัจจัยธุรกิจใหม่ (แค่ iridium deal-progress) — mos แย่ลง ไม่ใช่ดีขึ้น; dilution ตอนนี้มีตัวเลขชัดขึ้น ($1.94b atm ใหม่) " data-stance="watch">
+    <a class="tile" href="RKLB.html" target="_blank" rel="noopener" data-search="rklb rocket lab corporation nasdaq: rklb industrials watch (คงเดิม) — ตัวเต็ง growth seat นอกจีน แต่ราคา $80.25 ขยับขึ้นไปครึ่งบนของกรอบ fv $70-85 ใน 3 วัน โดยไม่มีปัจจัยธุรกิจใหม่ (แค่ iridium deal-progress) — mos แย่ลง ไม่ใช่ดีขึ้น; dilution ตอนนี้มีตัวเลขชัดขึ้น ($1.94b atm ใหม่) " data-stance="watch" data-market="us">
       <div class="tile-top">
         <div class="tk">RKLB</div>
         <div class="score"><b>13</b><span>/30</span></div>
@@ -887,7 +896,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Communication Services<span>2</span></div>
   <div class="grid">
-    <a class="tile" href="ADVANC.html" target="_blank" rel="noopener" data-search="advanc advanced info service pcl (ais) set: advanc communication services watch · conviction medium — stock agent 16 พ.ย. 2026 (ลดจาก buy · medium หลังเปิดงบ q3 สอบทาน) · ยังไม่ถือ ไม่เคยถือ · 💰 cash cow · บทบาท: ตัวถ่วงพอร์ต ไม่ใช่ตัวโต " data-stance="buy">
+    <a class="tile" href="ADVANC.html" target="_blank" rel="noopener" data-search="advanc advanced info service pcl (ais) set: advanc communication services watch · conviction medium — stock agent 16 พ.ย. 2026 (ลดจาก buy · medium หลังเปิดงบ q3 สอบทาน) · ยังไม่ถือ ไม่เคยถือ · 💰 cash cow · บทบาท: ตัวถ่วงพอร์ต ไม่ใช่ตัวโต " data-stance="buy" data-market="th">
       <div class="tile-top">
         <div class="tk">ADVANC</div>
         <div class="score"><b>17</b><span>/30</span></div>
@@ -897,7 +906,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Value: 3/6"><span class="mb-ax">Value</span><span class="mb-track"><span class="mb-fill" style="width:50%;background:#f5c842"></span></span></div><div class="mb-row" title="Future: 2/6"><span class="mb-ax">Future</span><span class="mb-track"><span class="mb-fill" style="width:33%;background:#f5c842"></span></span></div><div class="mb-row" title="Past: 5/6"><span class="mb-ax">Past</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div><div class="mb-row" title="Health: 2/6"><span class="mb-ax">Health</span><span class="mb-track"><span class="mb-fill" style="width:33%;background:#f5c842"></span></span></div><div class="mb-row" title="Dividend: 5/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div></div>
       <div class="stance" style="color:#30d97b;border-color:#30d97b">WATCH · conviction Medium — stock agent 16 พ.ย. 2026</div>
     </a>
-    <a class="tile" href="RDDT.html" target="_blank" rel="noopener" data-search="rddt reddit, inc. nyse: rddt communication services 👀 watch · medium — ยังไม่ซื้อที่ $98.45 (≈ ฿3,332) · 🚀 high growth (เสี่ยงหลุดเกณฑ์ปี 2027) · gate 2/3: margin of safety ❌ · clear model ✅ · market leader ✅ (แบบแคบ) · ไม่เคยถือ ไม่อยู่ใน watchlist · ยังไม่มีมติสภา (รอ on-demand vote) " data-stance="watch">
+    <a class="tile" href="RDDT.html" target="_blank" rel="noopener" data-search="rddt reddit, inc. nyse: rddt communication services 👀 watch · medium — ยังไม่ซื้อที่ $98.45 (≈ ฿3,332) · 🚀 high growth (เสี่ยงหลุดเกณฑ์ปี 2027) · gate 2/3: margin of safety ❌ · clear model ✅ · market leader ✅ (แบบแคบ) · ไม่เคยถือ ไม่อยู่ใน watchlist · ยังไม่มีมติสภา (รอ on-demand vote) " data-stance="watch" data-market="us">
       <div class="tile-top">
         <div class="tk">RDDT</div>
         <div class="score"><b>17</b><span>/30</span></div>
@@ -910,7 +919,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Banking<span>2</span></div>
   <div class="grid">
-    <a class="tile" href="KBANK.html" target="_blank" rel="noopener" data-search="kbank kasikornbank public company limited set: kbank banking watch · conviction medium · no position — re-eval #3, 2026-11-06 (unchanged; thesis firmer after q3 nim 2.89% + bot hold) " data-stance="watch">
+    <a class="tile" href="KBANK.html" target="_blank" rel="noopener" data-search="kbank kasikornbank public company limited set: kbank banking watch · conviction medium · no position — re-eval #3, 2026-11-06 (unchanged; thesis firmer after q3 nim 2.89% + bot hold) " data-stance="watch" data-market="th">
       <div class="tile-top">
         <div class="tk">KBANK</div>
         <div class="score"><b>17</b><span>/30</span></div>
@@ -920,7 +929,7 @@ border-top:1px solid var(--border);padding-top:18px}
       <div class="mini-bars"><div class="mb-row" title="Valuation: 3/6"><span class="mb-ax">Valuation</span><span class="mb-track"><span class="mb-fill" style="width:50%;background:#f5c842"></span></span></div><div class="mb-row" title="Future Growth: 2/6"><span class="mb-ax">Future Growth</span><span class="mb-track"><span class="mb-fill" style="width:33%;background:#f5c842"></span></span></div><div class="mb-row" title="Past Performance: 3/6"><span class="mb-ax">Past Performance</span><span class="mb-track"><span class="mb-fill" style="width:50%;background:#f5c842"></span></span></div><div class="mb-row" title="Financial Health: 5/6"><span class="mb-ax">Financial Health</span><span class="mb-track"><span class="mb-fill" style="width:83%;background:#00c4b4"></span></span></div><div class="mb-row" title="Dividend: 4/6"><span class="mb-ax">Dividend</span><span class="mb-track"><span class="mb-fill" style="width:67%;background:#00c4b4"></span></span></div></div>
       <div class="stance" style="color:#f5c842;border-color:#f5c842">WATCH · conviction Medium · no position — re-eval #3, 2026-11-06</div>
     </a>
-    <a class="tile" href="SCB.html" target="_blank" rel="noopener" data-search="scb scb x public company limited set: scb banking watch · conviction medium (unchanged) · no position — news-driven re-evaluation 2026-11-06 " data-stance="watch">
+    <a class="tile" href="SCB.html" target="_blank" rel="noopener" data-search="scb scb x public company limited set: scb banking watch · conviction medium (unchanged) · no position — news-driven re-evaluation 2026-11-06 " data-stance="watch" data-market="th">
       <div class="tile-top">
         <div class="tk">SCB</div>
         <div class="score"><b>17</b><span>/30</span></div>
@@ -933,7 +942,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Financial Services<span>1</span></div>
   <div class="grid">
-    <a class="tile" href="NU.html" target="_blank" rel="noopener" data-search="nu nu holdings ltd. (nubank) nyse: nu financial services watch (medium) — 🚀 high growth · ธุรกิจผ่าน ราคายังไม่ผ่าน · 3 ประตู: mos ❌ · clear model ✅ · leader ✅ (2/3) · ไม่เคยถือ ไม่อยู่ใน watchlist " data-stance="watch">
+    <a class="tile" href="NU.html" target="_blank" rel="noopener" data-search="nu nu holdings ltd. (nubank) nyse: nu financial services watch (medium) — 🚀 high growth · ธุรกิจผ่าน ราคายังไม่ผ่าน · 3 ประตู: mos ❌ · clear model ✅ · leader ✅ (2/3) · ไม่เคยถือ ไม่อยู่ใน watchlist " data-stance="watch" data-market="us">
       <div class="tile-top">
         <div class="tk">NU</div>
         <div class="score"><b>17</b><span>/30</span></div>
@@ -946,7 +955,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Fintech / Digital Banking<span>1</span></div>
   <div class="grid">
-    <a class="tile" href="SOFI.html" target="_blank" rel="noopener" data-search="sofi sofi technologies nasdaq: sofi · set drx: sofi23 fintech / digital banking buy (starter) — 3-1 council pass ฟินเทค ธนาคาร สินเชื่อ" data-stance="buy">
+    <a class="tile" href="SOFI.html" target="_blank" rel="noopener" data-search="sofi sofi technologies nasdaq: sofi · set drx: sofi23 fintech / digital banking buy (starter) — 3-1 council pass ฟินเทค ธนาคาร สินเชื่อ" data-stance="buy" data-market="us">
       <div class="tile-top">
         <div class="tk">SOFI</div>
         <div class="score"><b>17</b><span>/30</span></div>
@@ -959,7 +968,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Mobility<span>1</span></div>
   <div class="grid">
-    <a class="tile" href="UBER.html" target="_blank" rel="noopener" data-search="uber uber technologies nyse: uber · thai dr uber06.bk (kkps, 1000:1, thin ~฿522k/day) mobility watch (medium) — q3 scored 2 pass / 1 fail / 1 pass-with-asterisk; not upgraded to high เรียกรถ เดลิเวอรี่ แท็กซี่" data-stance="watch">
+    <a class="tile" href="UBER.html" target="_blank" rel="noopener" data-search="uber uber technologies nyse: uber · thai dr uber06.bk (kkps, 1000:1, thin ~฿522k/day) mobility watch (medium) — q3 scored 2 pass / 1 fail / 1 pass-with-asterisk; not upgraded to high เรียกรถ เดลิเวอรี่ แท็กซี่" data-stance="watch" data-market="us">
       <div class="tile-top">
         <div class="tk">UBER</div>
         <div class="score"><b>17</b><span>/30</span></div>
@@ -972,7 +981,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Managed Care / Health Insurance<span>1</span></div>
   <div class="grid">
-    <a class="tile" href="UNH.html" target="_blank" rel="noopener" data-search="unh unitedhealth group nyse: unh managed care / health insurance watch · medium — คงเดิม. ราคา $339.85 (11-23) หลังตก $413→$330 จาก cms crush proposed rule; ไม่มี filing ใหม่จาก unh, thesis ไม่เสีย แต่ขนาด clawback unh ยังไม่มีตัวเลข · รอ outlook 2027 ก่อนสิ้นปี · ทบทวนภายใน 2027-02-15 ประกันสุขภาพ สหรัฐ" data-stance="watch">
+    <a class="tile" href="UNH.html" target="_blank" rel="noopener" data-search="unh unitedhealth group nyse: unh managed care / health insurance watch · medium — คงเดิม. ราคา $339.85 (11-23) หลังตก $413→$330 จาก cms crush proposed rule; ไม่มี filing ใหม่จาก unh, thesis ไม่เสีย แต่ขนาด clawback unh ยังไม่มีตัวเลข · รอ outlook 2027 ก่อนสิ้นปี · ทบทวนภายใน 2027-02-15 ประกันสุขภาพ สหรัฐ" data-stance="watch" data-market="us">
       <div class="tile-top">
         <div class="tk">UNH</div>
         <div class="score"><b>17</b><span>/30</span></div>
@@ -985,7 +994,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Financial Data &amp; Index Provider<span>1</span></div>
   <div class="grid">
-    <a class="tile" href="MSCI.html" target="_blank" rel="noopener" data-search="msci msci inc. nyse: msci financial data &amp; index provider watch · thesis_type: neither · conviction high — fails both buy criteria (yield ~1.35% &lt;3%, rev growth 12.4% &lt;30%), no thai dr, buyable money ฿0 (kss margin loan). 16–20 nov us rout took price $659.95→$610.48 (−7.5%) with no company-specific news: market-wide de-rating, thesis intact; ~9% below fv but add zone ≤$515 not reached. " data-stance="buy">
+    <a class="tile" href="MSCI.html" target="_blank" rel="noopener" data-search="msci msci inc. nyse: msci financial data &amp; index provider watch · thesis_type: neither · conviction high — fails both buy criteria (yield ~1.35% &lt;3%, rev growth 12.4% &lt;30%), no thai dr, buyable money ฿0 (kss margin loan). 16–20 nov us rout took price $659.95→$610.48 (−7.5%) with no company-specific news: market-wide de-rating, thesis intact; ~9% below fv but add zone ≤$515 not reached. " data-stance="buy" data-market="us">
       <div class="tile-top">
         <div class="tk">MSCI</div>
         <div class="score"><b>16</b><span>/30</span></div>
@@ -998,7 +1007,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Media &amp; Entertainment<span>1</span></div>
   <div class="grid">
-    <a class="tile" href="NFLX80.html" target="_blank" rel="noopener" data-search="nflx80 netflix set dr · nasdaq: nflx media &amp; entertainment watch (conviction medium) — refresh 23 nov 2026 · no position (sold 200,000 @ ฿2.72 on 3 sep, +42,000) · nflx $56.73 (20 nov, new 52w low, -13.5% since 5 nov) / dr ฿1.97, nav ฿1.943 — below door 1 สตรีมมิ่ง หนัง ซีรีส์ บันเทิง" data-stance="watch">
+    <a class="tile" href="NFLX80.html" target="_blank" rel="noopener" data-search="nflx80 netflix set dr · nasdaq: nflx media &amp; entertainment watch (conviction medium) — refresh 23 nov 2026 · no position (sold 200,000 @ ฿2.72 on 3 sep, +42,000) · nflx $56.73 (20 nov, new 52w low, -13.5% since 5 nov) / dr ฿1.97, nav ฿1.943 — below door 1 สตรีมมิ่ง หนัง ซีรีส์ บันเทิง" data-stance="watch" data-market="us">
       <div class="tile-top">
         <div class="tk">NFLX80</div>
         <div class="score"><b>16</b><span>/30</span></div>
@@ -1011,7 +1020,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Software / Cloud Infrastructure<span>1</span></div>
   <div class="grid">
-    <a class="tile" href="ORCL19.html" target="_blank" rel="noopener" data-search="orcl19 oracle corporation set dr · nyse: orcl software / cloud infrastructure watch · conviction medium · 🚀 high growth (ไม่ใช่ cash cow) · ทบทวน 23 พ.ย. 2026 หลัง rout 16–20 พ.ย.: ราคา $101.19 (−19% ใน 5 session) = market de-rating + credit reflexivity ไม่พบข่าว thesis ใหม่ · stance คงเดิม · ฿0 buyable (kss loan) " data-stance="buy">
+    <a class="tile" href="ORCL19.html" target="_blank" rel="noopener" data-search="orcl19 oracle corporation set dr · nyse: orcl software / cloud infrastructure watch · conviction medium · 🚀 high growth (ไม่ใช่ cash cow) · ทบทวน 23 พ.ย. 2026 หลัง rout 16–20 พ.ย.: ราคา $101.19 (−19% ใน 5 session) = market de-rating + credit reflexivity ไม่พบข่าว thesis ใหม่ · stance คงเดิม · ฿0 buyable (kss loan) " data-stance="buy" data-market="us">
       <div class="tile-top">
         <div class="tk">ORCL19</div>
         <div class="score"><b>16</b><span>/30</span></div>
@@ -1024,7 +1033,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Consumer Electronics<span>1</span></div>
   <div class="grid">
-    <a class="tile" href="XIAOMI.html" target="_blank" rel="noopener" data-search="xiaomi xiaomi corp set dr · hkex: 1810 consumer electronics watch (no position, medium conviction) · rev15 2026-11-23: hk$27.52 after china-tech rout, -12% from rev13; q3 print 24 nov unresolved; no mos yet มือถือ สมาร์ทโฟน อีวี จีน" data-stance="watch">
+    <a class="tile" href="XIAOMI.html" target="_blank" rel="noopener" data-search="xiaomi xiaomi corp set dr · hkex: 1810 consumer electronics watch (no position, medium conviction) · rev15 2026-11-23: hk$27.52 after china-tech rout, -12% from rev13; q3 print 24 nov unresolved; no mos yet มือถือ สมาร์ทโฟน อีวี จีน" data-stance="watch" data-market="cn">
       <div class="tile-top">
         <div class="tk">XIAOMI</div>
         <div class="score"><b>16</b><span>/30</span></div>
@@ -1037,7 +1046,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Software — Cybersecurity<span>1</span></div>
   <div class="grid">
-    <a class="tile" href="CRWD.html" target="_blank" rel="noopener" data-search="crwd crowdstrike holdings nasdaq: crwd software — cybersecurity watch — elite franchise, but no margin of safety at ~41x sales near 52-wk highs ไซเบอร์ ความปลอดภัย ซอฟต์แวร์" data-stance="watch">
+    <a class="tile" href="CRWD.html" target="_blank" rel="noopener" data-search="crwd crowdstrike holdings nasdaq: crwd software — cybersecurity watch — elite franchise, but no margin of safety at ~41x sales near 52-wk highs ไซเบอร์ ความปลอดภัย ซอฟต์แวร์" data-stance="watch" data-market="us">
       <div class="tile-top">
         <div class="tk">CRWD</div>
         <div class="score"><b>15</b><span>/30</span></div>
@@ -1050,7 +1059,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Technology — Enterprise Software<span>1</span></div>
   <div class="grid">
-    <a class="tile" href="NOW19.html" target="_blank" rel="noopener" data-search="now19 servicenow, inc. set dr · nyse: now technology — enterprise software watch, medium conviction — ราคา $87.6 ต่ำกว่าขอบล่าง fv $96–115 ~9% (de-rating ทั้งกลุ่ม ไม่มีข่าว/ตัวเลขบริษัทใหม่) แต่ growth ชะลอ, seat-compression ยังพิสูจน์ไม่ได้, เงินซื้อ ฿0 " data-stance="watch">
+    <a class="tile" href="NOW19.html" target="_blank" rel="noopener" data-search="now19 servicenow, inc. set dr · nyse: now technology — enterprise software watch, medium conviction — ราคา $87.6 ต่ำกว่าขอบล่าง fv $96–115 ~9% (de-rating ทั้งกลุ่ม ไม่มีข่าว/ตัวเลขบริษัทใหม่) แต่ growth ชะลอ, seat-compression ยังพิสูจน์ไม่ได้, เงินซื้อ ฿0 " data-stance="watch" data-market="us">
       <div class="tile-top">
         <div class="tk">NOW19</div>
         <div class="score"><b>15</b><span>/30</span></div>
@@ -1063,7 +1072,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Technology — Optical Networking / AI Infrastructure<span>1</span></div>
   <div class="grid">
-    <a class="tile" href="AAOI.html" target="_blank" rel="noopener" data-search="aaoi applied optoelectronics nasdaq: aaoi · set dr: aaoi03 / aaoi23 technology — optical networking / ai infrastructure watch — medium · 🚀 high growth. growth real + dr blocker gone, but no margin of safety at 15x sales mid a 3rd dilution round with gaap losses. not a chase. " data-stance="watch">
+    <a class="tile" href="AAOI.html" target="_blank" rel="noopener" data-search="aaoi applied optoelectronics nasdaq: aaoi · set dr: aaoi03 / aaoi23 technology — optical networking / ai infrastructure watch — medium · 🚀 high growth. growth real + dr blocker gone, but no margin of safety at 15x sales mid a 3rd dilution round with gaap losses. not a chase. " data-stance="watch" data-market="us">
       <div class="tile-top">
         <div class="tk">AAOI</div>
         <div class="score"><b>14</b><span>/30</span></div>
@@ -1076,7 +1085,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Consumer Discretionary / Technology<span>1</span></div>
   <div class="grid">
-    <a class="tile" href="AMZN80.html" target="_blank" rel="noopener" data-search="amzn80 amazon.com, inc. nasdaq: amzn consumer discretionary / technology watch — medium-high (คงเดิม) · not held · 23 พ.ย.: amzn $246.82 (20 พ.ย.) ต่ำกว่า base $252 ~2% = เข้าไม้ 1 (฿2.11) แต่ mos บาง · ตลาดลง market-wide (fed hike + ai sentiment) + leo launch failure; thesis (aws +39%) ไม่เสีย · fcf ttm −$42.4b · เงินซื้อ ฿0 จน margin loan หมด " data-stance="watch">
+    <a class="tile" href="AMZN80.html" target="_blank" rel="noopener" data-search="amzn80 amazon.com, inc. nasdaq: amzn consumer discretionary / technology watch — medium-high (คงเดิม) · not held · 23 พ.ย.: amzn $246.82 (20 พ.ย.) ต่ำกว่า base $252 ~2% = เข้าไม้ 1 (฿2.11) แต่ mos บาง · ตลาดลง market-wide (fed hike + ai sentiment) + leo launch failure; thesis (aws +39%) ไม่เสีย · fcf ttm −$42.4b · เงินซื้อ ฿0 จน margin loan หมด " data-stance="watch" data-market="us">
       <div class="tile-top">
         <div class="tk">AMZN80</div>
         <div class="score"><b>14</b><span>/30</span></div>
@@ -1089,7 +1098,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Utilities<span>1</span></div>
   <div class="grid">
-    <a class="tile" href="GULF.html" target="_blank" rel="noopener" data-search="gulf gulf development public company limited set: gulf utilities watch (ไม่ไล่ที่ ฿62.50) — medium-high คงเดิม · รีวิวเชิงข่าว 6 พ.ย.: ไม่มีข่าวเฉพาะ gulf, macro (fed hike dec, ai-reg) ไม่เปลี่ยน thesis · ราคายังสูงกว่า fv ฿48–58 · alert ฿56/฿52 ยังไม่โดน · รอ q3 กลาง พ.ย. " data-stance="watch">
+    <a class="tile" href="GULF.html" target="_blank" rel="noopener" data-search="gulf gulf development public company limited set: gulf utilities watch (ไม่ไล่ที่ ฿62.50) — medium-high คงเดิม · รีวิวเชิงข่าว 6 พ.ย.: ไม่มีข่าวเฉพาะ gulf, macro (fed hike dec, ai-reg) ไม่เปลี่ยน thesis · ราคายังสูงกว่า fv ฿48–58 · alert ฿56/฿52 ยังไม่โดน · รอ q3 กลาง พ.ย. " data-stance="watch" data-market="th">
       <div class="tile-top">
         <div class="tk">GULF</div>
         <div class="score"><b>14</b><span>/30</span></div>
@@ -1102,7 +1111,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Energy<span>1</span></div>
   <div class="grid">
-    <a class="tile" href="PTT.html" target="_blank" rel="noopener" data-search="ptt ptt public company limited set: ptt energy watch · conviction medium · no position yet — news-driven re-eval 2026-11-06 (unchanged from 2026-09-28; price fell ฿43→฿39 into mid fair-value range) " data-stance="watch">
+    <a class="tile" href="PTT.html" target="_blank" rel="noopener" data-search="ptt ptt public company limited set: ptt energy watch · conviction medium · no position yet — news-driven re-eval 2026-11-06 (unchanged from 2026-09-28; price fell ฿43→฿39 into mid fair-value range) " data-stance="watch" data-market="th">
       <div class="tile-top">
         <div class="tk">PTT</div>
         <div class="score"><b>14</b><span>/30</span></div>
@@ -1115,7 +1124,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Industrials / Robotics<span>1</span></div>
   <div class="grid">
-    <a class="tile" href="9880.html" target="_blank" rel="noopener" data-search="9880 ubtech robotics (优必选科技) hkex: 9880 · thai dr available industrials / robotics watch (medium conviction) — real humanoid growth, but price hk$57.90 is inside fair value hk$47–63; fails margin-of-safety and clear-business-model gates. not held. review 2027-03-31 after fy26 results. " data-stance="watch">
+    <a class="tile" href="9880.html" target="_blank" rel="noopener" data-search="9880 ubtech robotics (优必选科技) hkex: 9880 · thai dr available industrials / robotics watch (medium conviction) — real humanoid growth, but price hk$57.90 is inside fair value hk$47–63; fails margin-of-safety and clear-business-model gates. not held. review 2027-03-31 after fy26 results. " data-stance="watch" data-market="cn">
       <div class="tile-top">
         <div class="tk">9880</div>
         <div class="score"><b>13</b><span>/30</span></div>
@@ -1128,7 +1137,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Social Media / Digital Advertising<span>1</span></div>
   <div class="grid">
-    <a class="tile" href="META.html" target="_blank" rel="noopener" data-search="meta meta platforms nasdaq: meta social media / digital advertising 👀 watch · medium — ยังไม่ซื้อที่ $560.84 (meta80 nav ≈ ฿2.37): rout ทั้งตลาด/ai-capex ดันราคาเข้า base fv $490–580 (ครึ่งบน) แต่ยังสูงกว่าโซนซื้อ ≤$480 ~17%; thesis ไม่พัง (ไม่มีงบใหม่) แต่ mos ยังไม่พอ + เงินซื้อ ฿0 โซเชียล เฟซบุ๊ก ไอจี โฆษณา เอไอ" data-stance="watch">
+    <a class="tile" href="META.html" target="_blank" rel="noopener" data-search="meta meta platforms nasdaq: meta social media / digital advertising 👀 watch · medium — ยังไม่ซื้อที่ $560.84 (meta80 nav ≈ ฿2.37): rout ทั้งตลาด/ai-capex ดันราคาเข้า base fv $490–580 (ครึ่งบน) แต่ยังสูงกว่าโซนซื้อ ≤$480 ~17%; thesis ไม่พัง (ไม่มีงบใหม่) แต่ mos ยังไม่พอ + เงินซื้อ ฿0 โซเชียล เฟซบุ๊ก ไอจี โฆษณา เอไอ" data-stance="watch" data-market="us">
       <div class="tile-top">
         <div class="tk">META</div>
         <div class="score"><b>13</b><span>/30</span></div>
@@ -1141,7 +1150,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Healthcare — Managed Care<span>1</span></div>
   <div class="grid">
-    <a class="tile" href="MOH.html" target="_blank" rel="noopener" data-search="[position details omitted on the public site]" data-stance="buy">
+    <a class="tile" href="MOH.html" target="_blank" rel="noopener" data-search="[position details omitted on the public site]" data-stance="buy" data-market="us">
       <div class="tile-top">
         <div class="tk">MOH</div>
         <div class="score"><b>13</b><span>/30</span></div>
@@ -1154,7 +1163,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">AI Infrastructure<span>1</span></div>
   <div class="grid">
-    <a class="tile" href="NBIS.html" target="_blank" rel="noopener" data-search="nbis nebius group n.v. nasdaq: nbis ai infrastructure watch · medium — not held, not on watchlist. q3 (12 nov) beat on revenue but cut 2026 to low end, raised capex to ~$27b (2026) / $40–45b (2027), slipped nj/microsoft to 2q27. gates: mos ❌ · clear model ⚠️ · market leader ⚠️. releasable money ฿0 (o25 repays margin loan first). " data-stance="watch">
+    <a class="tile" href="NBIS.html" target="_blank" rel="noopener" data-search="nbis nebius group n.v. nasdaq: nbis ai infrastructure watch · medium — not held, not on watchlist. q3 (12 nov) beat on revenue but cut 2026 to low end, raised capex to ~$27b (2026) / $40–45b (2027), slipped nj/microsoft to 2q27. gates: mos ❌ · clear model ⚠️ · market leader ⚠️. releasable money ฿0 (o25 repays margin loan first). " data-stance="watch" data-market="us">
       <div class="tile-top">
         <div class="tk">NBIS</div>
         <div class="score"><b>13</b><span>/30</span></div>
@@ -1167,7 +1176,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Nuclear energy / SMR<span>1</span></div>
   <div class="grid">
-    <a class="tile" href="OKLO.html" target="_blank" rel="noopener" data-search="oklo oklo inc. nyse: oklo · set dr: oklo23 / oklo03 nuclear energy / smr avoid นิวเคลียร์ พลังงาน เอสเอ็มอาร์" data-stance="avoid">
+    <a class="tile" href="OKLO.html" target="_blank" rel="noopener" data-search="oklo oklo inc. nyse: oklo · set dr: oklo23 / oklo03 nuclear energy / smr avoid นิวเคลียร์ พลังงาน เอสเอ็มอาร์" data-stance="avoid" data-market="us">
       <div class="tile-top">
         <div class="tk">OKLO</div>
         <div class="score"><b>11</b><span>/30</span></div>
@@ -1180,7 +1189,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Consumer Defensive · Education<span>1</span></div>
   <div class="grid">
-    <a class="tile" href="TIANLI.html" target="_blank" rel="noopener" data-search="tianli tianli international holdings (天立国际控股) hkex: 1773 consumer defensive · education avoid (watchlist ไม่ลงเงิน) conviction high — ครั้งที่ 7 · ราคาทำ low ใหม่ hk$0.69 แต่ไม่ใช่ mos: profit warning (h2 กำไร ≈−50%) + binary related-party ยังค้าง · เงินซื้อ ฿0 " data-stance="avoid">
+    <a class="tile" href="TIANLI.html" target="_blank" rel="noopener" data-search="tianli tianli international holdings (天立国际控股) hkex: 1773 consumer defensive · education avoid (watchlist ไม่ลงเงิน) conviction high — ครั้งที่ 7 · ราคาทำ low ใหม่ hk$0.69 แต่ไม่ใช่ mos: profit warning (h2 กำไร ≈−50%) + binary related-party ยังค้าง · เงินซื้อ ฿0 " data-stance="avoid" data-market="cn">
       <div class="tile-top">
         <div class="tk">TIANLI</div>
         <div class="score"><b>11</b><span>/30</span></div>
@@ -1193,7 +1202,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Fintech — Crypto Exchange<span>1</span></div>
   <div class="grid">
-    <a class="tile" href="COIN01.html" target="_blank" rel="noopener" data-search="coin01 coinbase global, inc. set dr · nasdaq: coin fintech — crypto exchange avoid, medium conviction (เท่าเดิม) — ราคาถึงโซน watch เดิม (≤$110–125) แล้ว แต่เงื่อนไข revenue q4 ไม่ผ่านและแย่ลง; ไม่มี mos (base-mid ≈ ราคา); ไม่ใช่ buy order (buyable money ฿0) " data-stance="avoid">
+    <a class="tile" href="COIN01.html" target="_blank" rel="noopener" data-search="coin01 coinbase global, inc. set dr · nasdaq: coin fintech — crypto exchange avoid, medium conviction (เท่าเดิม) — ราคาถึงโซน watch เดิม (≤$110–125) แล้ว แต่เงื่อนไข revenue q4 ไม่ผ่านและแย่ลง; ไม่มี mos (base-mid ≈ ราคา); ไม่ใช่ buy order (buyable money ฿0) " data-stance="avoid" data-market="us">
       <div class="tile-top">
         <div class="tk">COIN01</div>
         <div class="score"><b>10</b><span>/30</span></div>
@@ -1206,7 +1215,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Consumer Discretionary — Online Sports Betting &amp; Prediction Markets<span>1</span></div>
   <div class="grid">
-    <a class="tile" href="DKNG.html" target="_blank" rel="noopener" data-search="dkng draftkings inc. nasdaq: dkng consumer discretionary — online sports betting &amp; prediction markets watch — medium conviction (was avoid · medium). price $15.80 now sits at the bottom of the new fv $14–20 after the q3 miss/guide cut plus a market-wide rout; thesis not worse since 11 nov, but fcf still negative and guide credibility damaged — no buy (buyable money ฿0) " data-stance="avoid">
+    <a class="tile" href="DKNG.html" target="_blank" rel="noopener" data-search="dkng draftkings inc. nasdaq: dkng consumer discretionary — online sports betting &amp; prediction markets watch — medium conviction (was avoid · medium). price $15.80 now sits at the bottom of the new fv $14–20 after the q3 miss/guide cut plus a market-wide rout; thesis not worse since 11 nov, but fcf still negative and guide credibility damaged — no buy (buyable money ฿0) " data-stance="avoid" data-market="us">
       <div class="tile-top">
         <div class="tk">DKNG</div>
         <div class="score"><b>9</b><span>/30</span></div>
@@ -1219,7 +1228,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Industrials · Electrical Equipment<span>1</span></div>
   <div class="grid">
-    <a class="tile" href="EOSE.html" target="_blank" rel="noopener" data-search="eose eos energy enterprises, inc. nasdaq: eose industrials · electrical equipment avoid — คงคำแนะนำเดิมจาก 2026-06-04 ไม่กลับข้าง · conviction high · thesis_type neither (ไม่ใช่ทั้ง cash cow และ high growth) " data-stance="avoid">
+    <a class="tile" href="EOSE.html" target="_blank" rel="noopener" data-search="eose eos energy enterprises, inc. nasdaq: eose industrials · electrical equipment avoid — คงคำแนะนำเดิมจาก 2026-06-04 ไม่กลับข้าง · conviction high · thesis_type neither (ไม่ใช่ทั้ง cash cow และ high growth) " data-stance="avoid" data-market="us">
       <div class="tile-top">
         <div class="tk">EOSE</div>
         <div class="score"><b>7</b><span>/30</span></div>
@@ -1232,7 +1241,7 @@ border-top:1px solid var(--border);padding-top:18px}
   </div>
   <div class="sector-head">Airlines<span>1</span></div>
   <div class="grid">
-    <a class="tile" href="AIRASIA.html" target="_blank" rel="noopener" data-search="airasia airasia group berhad bursa malaysia: 5238 (aagb) airlines avoid — high conviction (unchanged, 24-nov-26). q3 out 23-nov: 3rd straight loss (net rm381.3m; rm175.1m to shareholders), cash rm905.3m, current liabilities rm19.2b → insolvency/restructuring odds raised 25–30% → 40% under pre-set rule 4. $1b deal not closed, no new details (window dec-26–feb-27). new low rm0.425 despite brent $87. aav filing: ฿11.39b stuck at malaysian related parties (117% of aav equity); govt still no commitment (13-nov). never held; tracker only. re-evaluate only after five gates clear: (1) refinance closes covering the real gap (not just $1b headline vs reuters ≥$3b), (2) no lessor seizure/lawsuit, (3) q3 not a 3rd straight loss, (4) equity back to positive, (5) any government terms disclosed and not heavily dilutive. " data-stance="avoid">
+    <a class="tile" href="AIRASIA.html" target="_blank" rel="noopener" data-search="airasia airasia group berhad bursa malaysia: 5238 (aagb) airlines avoid — high conviction (unchanged, 24-nov-26). q3 out 23-nov: 3rd straight loss (net rm381.3m; rm175.1m to shareholders), cash rm905.3m, current liabilities rm19.2b → insolvency/restructuring odds raised 25–30% → 40% under pre-set rule 4. $1b deal not closed, no new details (window dec-26–feb-27). new low rm0.425 despite brent $87. aav filing: ฿11.39b stuck at malaysian related parties (117% of aav equity); govt still no commitment (13-nov). never held; tracker only. re-evaluate only after five gates clear: (1) refinance closes covering the real gap (not just $1b headline vs reuters ≥$3b), (2) no lessor seizure/lawsuit, (3) q3 not a 3rd straight loss, (4) equity back to positive, (5) any government terms disclosed and not heavily dilutive. " data-stance="avoid" data-market="other">
       <div class="tile-top">
         <div class="tk">AIRASIA</div>
         <div class="score"><b>2</b><span>/30</span></div>
@@ -1254,15 +1263,18 @@ border-top:1px solid var(--border);padding-top:18px}
   var tiles = Array.prototype.slice.call(document.querySelectorAll('.tile'));
   var heads = Array.prototype.slice.call(document.querySelectorAll('.sector-head'));
   var noHit = document.getElementById('no-hit');
-  var fbtns = Array.prototype.slice.call(document.querySelectorAll('.fbtn'));
+  var fbtns = Array.prototype.slice.call(document.querySelectorAll('.fbtn[data-f]'));
+  var mbtns = Array.prototype.slice.call(document.querySelectorAll('.fbtn[data-m]'));
   var stanceFilter = 'all';
+  var marketFilter = 'all';
   function filter(){
     var s = q.value.trim().toLowerCase();
     var hits = 0;
     tiles.forEach(function(t){
       var okText = !s || t.dataset.search.indexOf(s) !== -1;
       var okStance = stanceFilter === 'all' || t.dataset.stance === stanceFilter;
-      var show = okText && okStance;
+      var okMarket = marketFilter === 'all' || t.dataset.market === marketFilter;
+      var show = okText && okStance && okMarket;
       t.style.display = show ? '' : 'none';
       if (show) hits++;
     });
@@ -1280,6 +1292,13 @@ border-top:1px solid var(--border);padding-top:18px}
     b.addEventListener('click', function(){
       stanceFilter = b.dataset.f;
       fbtns.forEach(function(x){ x.classList.toggle('active', x === b); });
+      filter();
+    });
+  });
+  mbtns.forEach(function(b){
+    b.addEventListener('click', function(){
+      marketFilter = b.dataset.m;
+      mbtns.forEach(function(x){ x.classList.toggle('active', x === b); });
       filter();
     });
   });
